@@ -1,0 +1,4 @@
+.build/
+DuoLight.app/
+.DS_Store
+dist/
