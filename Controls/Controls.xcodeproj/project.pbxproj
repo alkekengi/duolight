@@ -1,0 +1,16 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 77; objects = {
+ A0 = {isa = PBXProject; buildConfigurationList = A1; compatibilityVersion = "Xcode 16.0"; mainGroup = A2; productRefGroup = A3; targets = (B0); };
+ A1 = {isa = XCConfigurationList; buildConfigurations = (A4); defaultConfigurationName = Release; };
+ A2 = {isa = PBXGroup; children = (B1, A3); sourceTree = "<group>"; };
+ A3 = {isa = PBXGroup; children = (B2); name = Products; sourceTree = "<group>"; };
+ A4 = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 6.0; ALWAYS_SEARCH_USER_PATHS = NO; }; };
+ B0 = {isa = PBXNativeTarget; name = DuoLightControls; productName = DuoLightControls; productType = "com.apple.product-type.app-extension"; productReference = B2; buildConfigurationList = B3; buildPhases = (B5, B6, B7); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (B1); };
+ B1 = {isa = PBXFileSystemSynchronizedRootGroup; path = Sources; sourceTree = "<group>"; };
+ B2 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = DuoLightControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+ B3 = {isa = XCConfigurationList; buildConfigurations = (B4); defaultConfigurationName = Release; };
+ B4 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_NAME = DuoLightControls; PRODUCT_BUNDLE_IDENTIFIER = local.duolight.app.controls; INFOPLIST_FILE = Info.plist; GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_ENTITLEMENTS = Controls.entitlements; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; INFOPLIST_KEY_CFBundleDisplayName = DuoLight; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; SKIP_INSTALL = YES; }; };
+ B5 = {isa = PBXSourcesBuildPhase; files = (); };
+ B6 = {isa = PBXFrameworksBuildPhase; files = (); };
+ B7 = {isa = PBXResourcesBuildPhase; files = (); };
+}; rootObject = A0; }
