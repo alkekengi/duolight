@@ -1,0 +1,83 @@
+/* Menus */
+"About DuoLight" = "О приложении DuoLight";
+"Settings…" = "Настройки…";
+"Hide DuoLight" = "Скрыть DuoLight";
+"Hide Others" = "Скрыть остальные";
+"Show All" = "Показать все";
+"Quit DuoLight" = "Завершить DuoLight";
+"Window" = "Окно";
+"Close" = "Закрыть";
+"Minimize" = "Убрать в Dock";
+"Bring All to Front" = "Все окна — на передний план";
+"Help" = "Справка";
+"DuoLight Help" = "Справка DuoLight";
+"All Apps Match System" = "Все приложения — как в системе";
+"Drag a window + %@ or %@" = "Перетягивание окна + %@ или %@";
+"Not supported by this version of macOS" = "Не поддерживается этой версией macOS";
+
+/* Panel */
+"Light" = "Светлое";
+"Dark" = "Темное";
+"Auto" = "Авто";
+"Appearance" = "Оформление";
+
+/* Settings */
+"DuoLight Settings" = "Настройки DuoLight";
+"While dragging a window" = "При перетягивании окна";
+"Show the panel" = "Показать панель";
+"Switch between light and dark" = "Светлое/темное оформление";
+"Number of presses" = "Количество нажатий";
+"Click a key to change it." = "Чтобы изменить клавишу, нажмите на нее.";
+"Press a key…" = "Нажмите клавишу…";
+"Press a key, with or without ⌃ ⌥ ⇧ ⌘. Esc cancels." = "Нажмите клавишу, можно вместе с ⌃ ⌥ ⇧ ⌘. Esc — отмена.";
+"The two shortcuts must be different. Change the key or the number of presses." = "Сочетания клавиш должны различаться. Измените клавишу или количество нажатий.";
+"Key %lld" = "Клавиша %lld";
+"Space" = "Пробел";
+"Open at Login" = "Открывать при входе";
+"Show in Menu Bar" = "Показывать в строке меню";
+"When the icon is hidden, open DuoLight again to come back here." = "Если значок скрыт, откройте DuoLight еще раз, чтобы вернуться сюда.";
+"Accessibility permission granted" = "Разрешение получено";
+"Accessibility permission needed" = "Универсальный доступ: требуется разрешение";
+"Open Accessibility Settings…" = "Открыть настройки Универсального доступа…";
+"General" = "Основные";
+"Language" = "Язык";
+"System Language" = "Язык системы";
+"Accessibility" = "Универсальный доступ";
+"Open System Settings…" = "Открыть Системные настройки…";
+"Lets DuoLight notice the shortcut while you drag." = "Позволяет DuoLight распознавать сочетание клавиш при перетягивании.";
+
+/* About window */
+"Check for Updates…" = "Проверить наличие обновлений…";
+"Version %@" = "Версия %@";
+"Checking for updates…" = "Проверка наличия обновлений…";
+"Latest" = "Последняя версия";
+"Version %@ is available" = "Доступна версия %@";
+"Download" = "Загрузить";
+"No releases published yet" = "Опубликованных версий пока нет";
+"Couldn’t check for updates" = "Не удалось проверить наличие обновлений";
+"Try Again" = "Повторить";
+
+/* Control Center */
+"Switch App Appearance" = "Сменить оформление приложения";
+"Switches the app in front between light and dark." = "Меняет оформление активного приложения со светлого на темное и обратно.";
+"Switch System Appearance" = "Сменить оформление системы";
+"Switches the whole Mac between light and dark." = "Меняет оформление всего Mac со светлого на темное и обратно.";
+"Match System" = "Как в системе";
+"Puts all apps back to the system appearance." = "Возвращает всем приложениям системное оформление.";
+"Opens DuoLight when you log in." = "Открывает DuoLight при входе в систему.";
+"Shows or hides the DuoLight icon in the menu bar." = "Показывает или скрывает значок DuoLight в строке меню.";
+"On" = "Вкл.";
+"Off" = "Выкл.";
+
+/* Help window */
+"How it works" = "Как это работает";
+"Drag a window and, while still holding the mouse button, press %@ to show the panel or %@ to switch between light and dark right away. Only that app changes; the others keep the system appearance." = "Перетягивайте окно и, не отпуская кнопку мыши, нажмите %@, чтобы показать панель, или %@, чтобы сразу сменить светлое оформление на темное или наоборот. Изменится только это приложение, остальные сохранят системное оформление.";
+"If the shortcut does nothing" = "Если сочетание клавиш не срабатывает";
+"Make sure DuoLight is turned on in System Settings → Privacy & Security → Accessibility. The window must have moved a little before you press the key." = "Убедитесь, что приложение DuoLight включено в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Универсальный доступ». Прежде чем нажимать клавишу, немного сдвиньте окно.";
+"If DuoLight is already on there, or you have just updated it, remove it from the list with the minus button, then quit it and open it again." = "Если DuoLight уже включен или Вы только что обновили его, удалите его из списка кнопкой «минус», затем завершите и откройте снова.";
+"If an app does not change" = "Если приложение не меняется";
+"Some apps have an appearance setting of their own. In that app, choose the automatic or system option." = "У некоторых приложений есть собственная настройка оформления. Выберите в таком приложении автоматический или системный вариант.";
+"If the wrong app changes" = "Если меняется не то приложение";
+"Choose “All Apps Match System” from the DuoLight menu. This also clears the appearances you have chosen." = "Выберите «Все приложения — как в системе» в меню DuoLight. При этом сбросятся и все выбранные Вами варианты оформления.";
+"How long it lasts" = "Как долго это действует";
+"Light and Dark in the panel stay even when the Mac changes, for example at sunset. Auto follows the Mac again. When you quit DuoLight or restart the Mac, all apps go back to the system appearance." = "Варианты «Светлое» и «Темное» на панели сохраняются, даже когда оформление Mac меняется, например на закате. С вариантом «Авто» приложение снова следует за Mac. Когда Вы завершаете DuoLight или перезагружаете Mac, все приложения возвращаются к оформлению системы.";

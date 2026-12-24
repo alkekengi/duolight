@@ -1,0 +1,83 @@
+/* Menus */
+"About DuoLight" = "Über DuoLight";
+"Settings…" = "Einstellungen …";
+"Hide DuoLight" = "DuoLight ausblenden";
+"Hide Others" = "Andere ausblenden";
+"Show All" = "Alle einblenden";
+"Quit DuoLight" = "DuoLight beenden";
+"Window" = "Fenster";
+"Close" = "Schließen";
+"Minimize" = "Minimieren";
+"Bring All to Front" = "Alle nach vorne bringen";
+"Help" = "Hilfe";
+"DuoLight Help" = "DuoLight-Hilfe";
+"All Apps Match System" = "Alle Apps an System anpassen";
+"Drag a window + %@ or %@" = "Fenster ziehen + %@ oder %@";
+"Not supported by this version of macOS" = "Wird von dieser macOS-Version nicht unterstützt";
+
+/* Panel */
+"Light" = "Hell";
+"Dark" = "Dunkel";
+"Auto" = "Automatisch";
+"Appearance" = "Erscheinungsbild";
+
+/* Settings */
+"DuoLight Settings" = "DuoLight-Einstellungen";
+"While dragging a window" = "Beim Ziehen eines Fensters";
+"Show the panel" = "Panel einblenden";
+"Switch between light and dark" = "Zwischen Hell und Dunkel wechseln";
+"Number of presses" = "Anzahl der Tastendrücke";
+"Click a key to change it." = "Klicke auf eine Taste, um sie zu ändern.";
+"Press a key…" = "Taste drücken …";
+"Press a key, with or without ⌃ ⌥ ⇧ ⌘. Esc cancels." = "Drücke eine Taste, mit oder ohne ⌃ ⌥ ⇧ ⌘. „esc“ bricht ab.";
+"The two shortcuts must be different. Change the key or the number of presses." = "Die beiden Kurzbefehle müssen sich unterscheiden. Ändere die Taste oder die Anzahl der Tastendrücke.";
+"Key %lld" = "Taste %lld";
+"Space" = "Leertaste";
+"Open at Login" = "Bei der Anmeldung öffnen";
+"Show in Menu Bar" = "In Menüleiste anzeigen";
+"When the icon is hidden, open DuoLight again to come back here." = "Wenn das Symbol ausgeblendet ist, öffne DuoLight erneut, um hierher zurückzukehren.";
+"Accessibility permission granted" = "Zugriff auf Bedienungshilfen erlaubt";
+"Accessibility permission needed" = "Zugriff auf Bedienungshilfen erforderlich";
+"Open Accessibility Settings…" = "Einstellungen „Bedienungshilfen“ öffnen …";
+"General" = "Allgemein";
+"Language" = "Sprache";
+"System Language" = "Systemsprache";
+"Accessibility" = "Bedienungshilfen";
+"Open System Settings…" = "Systemeinstellungen öffnen …";
+"Lets DuoLight notice the shortcut while you drag." = "Damit erkennt DuoLight den Kurzbefehl, während du ein Fenster ziehst.";
+
+/* About window */
+"Check for Updates…" = "Nach Updates suchen …";
+"Version %@" = "Version %@";
+"Checking for updates…" = "Suche nach Updates …";
+"Latest" = "Neueste Version";
+"Version %@ is available" = "Version %@ ist verfügbar";
+"Download" = "Laden";
+"No releases published yet" = "Noch keine Version veröffentlicht";
+"Couldn’t check for updates" = "Suche nach Updates fehlgeschlagen";
+"Try Again" = "Erneut versuchen";
+
+/* Control Center */
+"Switch App Appearance" = "App-Erscheinungsbild wechseln";
+"Switches the app in front between light and dark." = "Wechselt das Erscheinungsbild der App im Vordergrund zwischen Hell und Dunkel.";
+"Switch System Appearance" = "System-Erscheinungsbild wechseln";
+"Switches the whole Mac between light and dark." = "Wechselt das Erscheinungsbild des gesamten Mac zwischen Hell und Dunkel.";
+"Match System" = "An System anpassen";
+"Puts all apps back to the system appearance." = "Setzt alle Apps auf das Erscheinungsbild des Systems zurück.";
+"Opens DuoLight when you log in." = "Öffnet DuoLight bei der Anmeldung.";
+"Shows or hides the DuoLight icon in the menu bar." = "Blendet das DuoLight-Symbol in der Menüleiste ein oder aus.";
+"On" = "Ein";
+"Off" = "Aus";
+
+/* Help window */
+"How it works" = "So funktioniert es";
+"Drag a window and, while still holding the mouse button, press %@ to show the panel or %@ to switch between light and dark right away. Only that app changes; the others keep the system appearance." = "Ziehe ein Fenster und drücke bei weiterhin gedrückter Maustaste %@, um das Panel einzublenden, oder %@, um sofort zwischen Hell und Dunkel zu wechseln. Nur diese App ändert sich, die anderen behalten das Erscheinungsbild des Systems.";
+"If the shortcut does nothing" = "Wenn der Kurzbefehl nichts bewirkt";
+"Make sure DuoLight is turned on in System Settings → Privacy & Security → Accessibility. The window must have moved a little before you press the key." = "Stelle sicher, dass DuoLight unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Bedienungshilfen“ aktiviert ist. Das Fenster muss sich ein wenig bewegt haben, bevor du die Taste drückst.";
+"If DuoLight is already on there, or you have just updated it, remove it from the list with the minus button, then quit it and open it again." = "Wenn DuoLight dort schon aktiviert ist oder gerade aktualisiert wurde, entferne es mit der Minustaste aus der Liste, beende es und öffne es erneut.";
+"If an app does not change" = "Wenn sich eine App nicht ändert";
+"Some apps have an appearance setting of their own. In that app, choose the automatic or system option." = "Manche Apps haben eine eigene Einstellung für das Erscheinungsbild. Wähle in der jeweiligen App die Option „Automatisch“ oder „System“.";
+"If the wrong app changes" = "Wenn sich die falsche App ändert";
+"Choose “All Apps Match System” from the DuoLight menu. This also clears the appearances you have chosen." = "Wähle „Alle Apps an System anpassen“ im Menü „DuoLight“. Dadurch werden auch die von dir gewählten Erscheinungsbilder zurückgesetzt.";
+"How long it lasts" = "Wie lange es anhält";
+"Light and Dark in the panel stay even when the Mac changes, for example at sunset. Auto follows the Mac again. When you quit DuoLight or restart the Mac, all apps go back to the system appearance." = "Hell und Dunkel im Panel bleiben, auch wenn sich der Mac ändert, zum Beispiel bei Sonnenuntergang. Mit „Automatisch“ folgt die App wieder dem Mac. Wenn du DuoLight beendest oder den Mac neu startest, kehren alle Apps zum Erscheinungsbild des Systems zurück.";

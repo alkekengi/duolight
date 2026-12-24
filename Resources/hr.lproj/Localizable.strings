@@ -1,0 +1,83 @@
+/* Menus */
+"About DuoLight" = "Više o aplikaciji DuoLight";
+"Settings…" = "Postavke…";
+"Hide DuoLight" = "Sakrij DuoLight";
+"Hide Others" = "Sakrij ostalo";
+"Show All" = "Prikaži sve";
+"Quit DuoLight" = "Zatvori DuoLight";
+"Window" = "Prozor";
+"Close" = "Zatvori";
+"Minimize" = "Smanji";
+"Bring All to Front" = "Postavi sve naprijed";
+"Help" = "Pomoć";
+"DuoLight Help" = "Pomoć za DuoLight";
+"All Apps Match System" = "Uskladi sve aplikacije sa sustavom";
+"Drag a window + %@ or %@" = "Povlačenje prozora + %@ ili %@";
+"Not supported by this version of macOS" = "Nije podržano u ovoj verziji sustava macOS";
+
+/* Panel */
+"Light" = "Svijetli";
+"Dark" = "Tamni";
+"Auto" = "Automatski";
+"Appearance" = "Izgled";
+
+/* Settings */
+"DuoLight Settings" = "Postavke aplikacije DuoLight";
+"While dragging a window" = "Dok povlačite prozor";
+"Show the panel" = "Prikaži ploču";
+"Switch between light and dark" = "Prebaci između svijetlog i tamnog izgleda";
+"Number of presses" = "Broj pritisaka";
+"Click a key to change it." = "Kliknite tipku da biste je promijenili.";
+"Press a key…" = "Pritisnite tipku…";
+"Press a key, with or without ⌃ ⌥ ⇧ ⌘. Esc cancels." = "Pritisnite tipku, sa ili bez ⌃ ⌥ ⇧ ⌘. Esc za odustajanje.";
+"The two shortcuts must be different. Change the key or the number of presses." = "Dva prečaca moraju biti različita. Promijenite tipku ili broj pritisaka.";
+"Key %lld" = "Tipka %lld";
+"Space" = "Razmaknica";
+"Open at Login" = "Otvori prilikom prijave";
+"Show in Menu Bar" = "Prikaži u traci s izbornicima";
+"When the icon is hidden, open DuoLight again to come back here." = "Kad je ikona skrivena, ponovno otvorite DuoLight za povratak ovamo.";
+"Accessibility permission granted" = "Dozvola za Pristupačnost odobrena";
+"Accessibility permission needed" = "Potrebna je dozvola za Pristupačnost";
+"Open Accessibility Settings…" = "Otvori postavke pristupačnosti…";
+"General" = "Općenito";
+"Language" = "Jezik";
+"System Language" = "Jezik sustava";
+"Accessibility" = "Pristupačnost";
+"Open System Settings…" = "Otvori Postavke sustava…";
+"Lets DuoLight notice the shortcut while you drag." = "Omogućuje aplikaciji DuoLight da prepozna prečac dok povlačite prozor.";
+
+/* About window */
+"Check for Updates…" = "Potraži ažuriranja…";
+"Version %@" = "Verzija %@";
+"Checking for updates…" = "Traženje ažuriranja…";
+"Latest" = "Najnovija verzija";
+"Version %@ is available" = "Dostupna je verzija %@";
+"Download" = "Preuzmi";
+"No releases published yet" = "Još nema objavljenih verzija";
+"Couldn’t check for updates" = "Provjera ažuriranja nije uspjela";
+"Try Again" = "Pokušaj ponovno";
+
+/* Control Center */
+"Switch App Appearance" = "Promijeni izgled aplikacije";
+"Switches the app in front between light and dark." = "Prebacuje aplikaciju u prvom planu između svijetlog i tamnog izgleda.";
+"Switch System Appearance" = "Promijeni izgled sustava";
+"Switches the whole Mac between light and dark." = "Prebacuje cijeli Mac između svijetlog i tamnog izgleda.";
+"Match System" = "Uskladi sa sustavom";
+"Puts all apps back to the system appearance." = "Vraća sve aplikacije na izgled sustava.";
+"Opens DuoLight when you log in." = "Otvara DuoLight prilikom prijave.";
+"Shows or hides the DuoLight icon in the menu bar." = "Prikazuje ili skriva ikonu aplikacije DuoLight u traci s izbornicima.";
+"On" = "Uključeno";
+"Off" = "Isključeno";
+
+/* Help window */
+"How it works" = "Kako radi";
+"Drag a window and, while still holding the mouse button, press %@ to show the panel or %@ to switch between light and dark right away. Only that app changes; the others keep the system appearance." = "Povucite prozor i, dok i dalje držite pritisnutu tipku miša, pritisnite %@ za prikaz ploče ili %@ za izravno prebacivanje između svijetlog i tamnog izgleda. Mijenja se samo ta aplikacija; ostale zadržavaju izgled sustava.";
+"If the shortcut does nothing" = "Ako prečac ne radi ništa";
+"Make sure DuoLight is turned on in System Settings → Privacy & Security → Accessibility. The window must have moved a little before you press the key." = "Provjerite je li DuoLight uključen u Postavkama sustava → Privatnost i sigurnost → Pristupačnost. Prozor se mora malo pomaknuti prije nego što pritisnete tipku.";
+"If DuoLight is already on there, or you have just updated it, remove it from the list with the minus button, then quit it and open it again." = "Ako je DuoLight već uključen ili ste ga upravo ažurirali, uklonite ga s popisa tipkom minus, zatim ga zatvorite i ponovno otvorite.";
+"If an app does not change" = "Ako se aplikacija ne promijeni";
+"Some apps have an appearance setting of their own. In that app, choose the automatic or system option." = "Neke aplikacije imaju vlastitu postavku izgleda. U takvoj aplikaciji odaberite automatsku opciju ili opciju sustava.";
+"If the wrong app changes" = "Ako se promijeni pogrešna aplikacija";
+"Choose “All Apps Match System” from the DuoLight menu. This also clears the appearances you have chosen." = "Odaberite “Uskladi sve aplikacije sa sustavom” u izborniku DuoLight. Time se poništava i izgled koji ste odabrali za pojedine aplikacije.";
+"How long it lasts" = "Koliko dugo traje";
+"Light and Dark in the panel stay even when the Mac changes, for example at sunset. Auto follows the Mac again. When you quit DuoLight or restart the Mac, all apps go back to the system appearance." = "Svijetli i Tamni na ploči ostaju i kad se Mac promijeni, na primjer u zalazak sunca. Uz Automatski aplikacija ponovno prati Mac. Kad zatvorite DuoLight ili ponovno pokrenete Mac, sve se aplikacije vraćaju na izgled sustava.";

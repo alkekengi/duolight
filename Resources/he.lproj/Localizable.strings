@@ -1,0 +1,83 @@
+/* Menus */
+"About DuoLight" = "מידע על DuoLight";
+"Settings…" = "הגדרות…";
+"Hide DuoLight" = "הסתרת DuoLight";
+"Hide Others" = "הסתרת יישומים אחרים";
+"Show All" = "הצגת כל היישומים";
+"Quit DuoLight" = "סיום DuoLight";
+"Window" = "חלון";
+"Close" = "סגירה";
+"Minimize" = "מזעור";
+"Bring All to Front" = "הבאת כל החלונות קדימה";
+"Help" = "עזרה";
+"DuoLight Help" = "עזרה בנושא DuoLight";
+"All Apps Match System" = "כל היישומים לפי המערכת";
+"Drag a window + %@ or %@" = "גרירת חלון + %@ או %@";
+"Not supported by this version of macOS" = "לא נתמך בגירסה זו של macOS";
+
+/* Panel */
+"Light" = "בהיר";
+"Dark" = "כהה";
+"Auto" = "אוטומטי";
+"Appearance" = "מראה";
+
+/* Settings */
+"DuoLight Settings" = "הגדרות DuoLight";
+"While dragging a window" = "במהלך גרירת חלון";
+"Show the panel" = "הצגת החלונית";
+"Switch between light and dark" = "מעבר בין בהיר לכהה";
+"Number of presses" = "מספר הלחיצות";
+"Click a key to change it." = "כדי לשנות מקש יש ללחוץ עליו.";
+"Press a key…" = "יש ללחוץ על מקש…";
+"Press a key, with or without ⌃ ⌥ ⇧ ⌘. Esc cancels." = "יש ללחוץ על מקש, עם ⌃ ⌥ ⇧ ⌘ או בלעדיהם. לביטול: Esc.";
+"The two shortcuts must be different. Change the key or the number of presses." = "שני קיצורי המקלדת חייבים להיות שונים זה מזה. יש לשנות את המקש או את מספר הלחיצות.";
+"Key %lld" = "מקש %lld";
+"Space" = "רווח";
+"Open at Login" = "פתיחה בעת ההתחברות";
+"Show in Menu Bar" = "הצגה בשורת התפריטים";
+"When the icon is hidden, open DuoLight again to come back here." = "כשהאייקון מוסתר, יש לפתוח שוב את DuoLight כדי לחזור לכאן.";
+"Accessibility permission granted" = "הרשאת הנגישות ניתנה";
+"Accessibility permission needed" = "נדרשת הרשאת נגישות";
+"Open Accessibility Settings…" = "פתיחת הגדרות ״נגישות״…";
+"General" = "כללי";
+"Language" = "שפה";
+"System Language" = "שפת המערכת";
+"Accessibility" = "נגישות";
+"Open System Settings…" = "פתיחת הגדרות המערכת…";
+"Lets DuoLight notice the shortcut while you drag." = "מאפשרת ל-DuoLight לזהות את קיצור המקלדת במהלך הגרירה.";
+
+/* About window */
+"Check for Updates…" = "חיפוש עדכונים…";
+"Version %@" = "גירסה %@";
+"Checking for updates…" = "מחפש עדכונים…";
+"Latest" = "הגירסה העדכנית ביותר";
+"Version %@ is available" = "גירסה %@ זמינה";
+"Download" = "הורדה";
+"No releases published yet" = "עדיין לא פורסמו גירסאות";
+"Couldn’t check for updates" = "לא ניתן היה לחפש עדכונים";
+"Try Again" = "ניסיון נוסף";
+
+/* Control Center */
+"Switch App Appearance" = "החלפת מראה היישום";
+"Switches the app in front between light and dark." = "מעביר את היישום הקדמי בין מראה בהיר לכהה.";
+"Switch System Appearance" = "החלפת מראה המערכת";
+"Switches the whole Mac between light and dark." = "מעביר את ה‑Mac כולו בין מראה בהיר לכהה.";
+"Match System" = "לפי המערכת";
+"Puts all apps back to the system appearance." = "מחזיר את כל היישומים למראה המערכת.";
+"Opens DuoLight when you log in." = "פותח את DuoLight בעת ההתחברות.";
+"Shows or hides the DuoLight icon in the menu bar." = "מציג או מסתיר את האייקון של DuoLight בשורת התפריטים.";
+"On" = "פעיל";
+"Off" = "כבוי";
+
+/* Help window */
+"How it works" = "איך זה עובד";
+"Drag a window and, while still holding the mouse button, press %@ to show the panel or %@ to switch between light and dark right away. Only that app changes; the others keep the system appearance." = "יש לגרור חלון ותוך כדי החזקת כפתור העכבר ללחוץ על %@ כדי להציג את החלונית או על %@ כדי לעבור מיד בין בהיר לכהה. רק היישום הזה משתנה; האחרים שומרים על מראה המערכת.";
+"If the shortcut does nothing" = "אם קיצור המקלדת לא פועל";
+"Make sure DuoLight is turned on in System Settings → Privacy & Security → Accessibility. The window must have moved a little before you press the key." = "יש לוודא ש-DuoLight מופעל ב״הגדרות המערכת״ ← ״פרטיות ואבטחה״ ← ״נגישות״. החלון צריך לזוז מעט לפני הלחיצה על המקש.";
+"If DuoLight is already on there, or you have just updated it, remove it from the list with the minus button, then quit it and open it again." = "אם DuoLight כבר מופעל שם או שעודכן זה עתה, יש להסיר אותו מהרשימה באמצעות כפתור המינוס, לסיים אותו ולפתוח אותו שוב.";
+"If an app does not change" = "אם יישום לא משתנה";
+"Some apps have an appearance setting of their own. In that app, choose the automatic or system option." = "ליישומים מסוימים יש הגדרת מראה משלהם. ביישום כזה יש לבחור באפשרות האוטומטית או באפשרות של המערכת.";
+"If the wrong app changes" = "אם משתנה יישום אחר";
+"Choose “All Apps Match System” from the DuoLight menu. This also clears the appearances you have chosen." = "יש לבחור באפשרות ״כל היישומים לפי המערכת״ בתפריט DuoLight. הפעולה גם מבטלת את בחירות המראה שלך.";
+"How long it lasts" = "כמה זמן זה נשמר";
+"Light and Dark in the panel stay even when the Mac changes, for example at sunset. Auto follows the Mac again. When you quit DuoLight or restart the Mac, all apps go back to the system appearance." = "האפשרויות ״בהיר״ ו״כהה״ בחלונית נשמרות גם כשה-Mac משתנה, למשל בשקיעה. עם ״אוטומטי״ היישום שוב הולך לפי ה-Mac. כשמסיימים את DuoLight או מפעילים מחדש את ה-Mac, כל היישומים חוזרים למראה המערכת.";

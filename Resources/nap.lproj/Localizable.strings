@@ -1,0 +1,83 @@
+/* Menus */
+"About DuoLight" = "Nfurmazione ngopp’a DuoLight";
+"Settings…" = "Mpustazione…";
+"Hide DuoLight" = "Annascunne DuoLight";
+"Hide Others" = "Annascunne ll’ate";
+"Show All" = "Fà veré tutt’ cose";
+"Quit DuoLight" = "Jesce ’a DuoLight";
+"Window" = "Fenesta";
+"Close" = "Nchiure";
+"Minimize" = "Faje chiu piccirill’";
+"Bring All to Front" = "Puort’ tutto annanze";
+"Help" = "Ajuto";
+"DuoLight Help" = "Ajuto ’e DuoLight";
+"All Apps Match System" = "Adatta tutte ll’app ô sistema";
+"Drag a window + %@ or %@" = "Strascina na fenesta + %@ o %@";
+"Not supported by this version of macOS" = "Nun funziona cu sta verzione ’e macOS";
+
+/* Panel */
+"Light" = "Chiaro";
+"Dark" = "Scuro";
+"Auto" = "Automateco";
+"Appearance" = "Aspetto";
+
+/* Settings */
+"DuoLight Settings" = "Mpustazione ’e DuoLight";
+"While dragging a window" = "Mentre strascine na fenesta";
+"Show the panel" = "Fà veré ’o pannello";
+"Switch between light and dark" = "Passa d’’o chiaro ô scuro e ô cuntrario";
+"Number of presses" = "Nummero ’e vote";
+"Click a key to change it." = "Clicca ngopp’a nu tasto p’’o cagnà.";
+"Press a key…" = "Premme nu tasto…";
+"Press a key, with or without ⌃ ⌥ ⇧ ⌘. Esc cancels." = "Premme nu tasto, cu o senza ⌃ ⌥ ⇧ ⌘. Esc p’annullà.";
+"The two shortcuts must be different. Change the key or the number of presses." = "’E ddoje scurciatore hann’a essere diverse. Cagna ’o tasto o quanta vote s’ha dda premmere.";
+"Key %lld" = "Tasto %lld";
+"Space" = "Spazio";
+"Open at Login" = "Arape quanno trase";
+"Show in Menu Bar" = "Fà veré dint’â barra d’’e menu";
+"When the icon is hidden, open DuoLight again to come back here." = "Si ll’icona è annascunnuta, arape n’ata vota DuoLight pe turnà ccà.";
+"Accessibility permission granted" = "Permesso Accessibilità dato";
+"Accessibility permission needed" = "Ce vò ’o permesso Accessibilità";
+"Open Accessibility Settings…" = "Arape ’e mpustazione Accessibilità…";
+"General" = "Generale";
+"Language" = "Lengua";
+"System Language" = "Lengua d’’o sistema";
+"Accessibility" = "Accessibilità";
+"Open System Settings…" = "Arape Impostazioni di Sistema…";
+"Lets DuoLight notice the shortcut while you drag." = "Accussì DuoLight s’addona d’’a scurciatora mentre strascine.";
+
+/* About window */
+"Check for Updates…" = "Cerca agghiurnamiente…";
+"Version %@" = "Verzione %@";
+"Checking for updates…" = "Sto cercanno agghiurnamiente…";
+"Latest" = "Ll’ùrdema verzione";
+"Version %@ is available" = "Ce sta ’a verzione %@";
+"Download" = "Scarreca";
+"No releases published yet" = "Ancora nisciuna verzione pubbrecata";
+"Couldn’t check for updates" = "Nun aggio pututo cercà agghiurnamiente";
+"Try Again" = "Prova n’ata vota";
+
+/* Control Center */
+"Switch App Appearance" = "Cagna ll’aspetto ’e ll’app";
+"Switches the app in front between light and dark." = "Cagna ll’aspetto ’e ll’app ca sta annanze, d’’o chiaro ô scuro e ô cuntrario.";
+"Switch System Appearance" = "Cagna ll’aspetto d’’o sistema";
+"Switches the whole Mac between light and dark." = "Cagna ll’aspetto ’e tutto ’o Mac, d’’o chiaro ô scuro e ô cuntrario.";
+"Match System" = "Adatta ô sistema";
+"Puts all apps back to the system appearance." = "Fa turnà tutte ll’app a ll’aspetto d’’o sistema.";
+"Opens DuoLight when you log in." = "Arape DuoLight quanno trase dint’ô Mac.";
+"Shows or hides the DuoLight icon in the menu bar." = "Fa veré o annasconne ll’icona ’e DuoLight dint’â barra d’’e menu.";
+"On" = "Appicciato";
+"Off" = "Stutato";
+
+/* Help window */
+"How it works" = "Comme funziona";
+"Drag a window and, while still holding the mouse button, press %@ to show the panel or %@ to switch between light and dark right away. Only that app changes; the others keep the system appearance." = "Strascina na fenesta e, senza lassà ’o buttone d’’o mouse, premme %@ pe fà veré ’o pannello o %@ pe passà subbeto d’’o chiaro ô scuro e ô cuntrario. Cagna sulo chell’app: ll’ate se teneno ll’aspetto d’’o sistema.";
+"If the shortcut does nothing" = "Si ’a scurciatora nun fa niente";
+"Make sure DuoLight is turned on in System Settings → Privacy & Security → Accessibility. The window must have moved a little before you press the key." = "Cuntrolla ca DuoLight sta appicciata dint’a Impostazioni di Sistema → Privacy e sicurezza → Accessibilità. Primma ’e premmere ’o tasto, ’a fenesta s’ha dda essere muvuta nu poco.";
+"If DuoLight is already on there, or you have just updated it, remove it from the list with the minus button, then quit it and open it again." = "Si DuoLight sta già appicciata o ll’hê aggiurnata mo, lievala ’a ll’elenco cu ’o buttone meno, po chiurela e arapela n’ata vota.";
+"If an app does not change" = "Si n’app nun cagna";
+"Some apps have an appearance setting of their own. In that app, choose the automatic or system option." = "Certe app teneno na mpustazione d’’a loro pe ll’aspetto. Dint’a chell’app scieglie chella automateca o chella d’’o sistema.";
+"If the wrong app changes" = "Si cagna n’ata app";
+"Choose “All Apps Match System” from the DuoLight menu. This also clears the appearances you have chosen." = "Scieglie “Adatta tutte ll’app ô sistema” d’’o menu DuoLight. Accussì s’annullano pure ll’aspette ca hê scigliuto.";
+"How long it lasts" = "Quanto dura";
+"Light and Dark in the panel stay even when the Mac changes, for example at sunset. Auto follows the Mac again. When you quit DuoLight or restart the Mac, all apps go back to the system appearance." = "Chiaro e Scuro dint’ô pannello restano pure quanno ’o Mac cagna, comme quanno scenne ’o sole. Cu Automateco ll’app va n’ata vota appriesso ô Mac. Quanno jesce ’a DuoLight o riavvie ’o Mac, tutte ll’app tornano a ll’aspetto d’’o sistema.";
