@@ -7,5 +7,7 @@ let package = Package(
     targets: [
         .target(name: "DuoLightCore"),
         .executableTarget(name: "DuoLight", dependencies: ["DuoLightCore"]),
+        .executableTarget(name: "DuoLightChecks", dependencies: ["DuoLightCore"]),
+        .testTarget(name: "DuoLightTests", dependencies: ["DuoLightCore"]),
     ]
 )
