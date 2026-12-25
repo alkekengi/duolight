@@ -42,7 +42,9 @@ struct ThemeSwitcherTests {
         #expect(mac.quiet.isEmpty, "it is light already")
         try await sunset()
         #expect(themes.theme(of: pid) == .light)
-        #expect(mac.quiet == [.light, .dark], "shown light to the app, then dark again")
+        // More than once if a program opens or closes on this Mac meanwhile: DuoLight then checks its apps again.
+        let times = mac.quiet.count / 2
+        #expect(times > 0 && mac.quiet == Array(repeating: [.light, .dark], count: times).flatMap { $0 }, "shown light to the app, then dark again")
     }
 
     @Test func automaticFollowsTheMac() async throws {

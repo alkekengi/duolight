@@ -34,32 +34,39 @@ jobs:
           BEFORE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || github.event.before }}
         run: ./.github/what-changed.sh "$BEFORE" | tee -a "$GITHUB_OUTPUT"
 
-  # "Tests" and "App" must pass before merging: .github/main-ruleset.json calls them by name.
+  # Must pass before merging: .github/main-ruleset.json calls it by name.
+  # Everything is in one job, to wait for one Mac and not for three.
   tests:
     name: Tests
     needs: changes
     if: ${{ !cancelled() && (needs.changes.outputs.code != 'false' || needs.changes.outputs.site != 'false') }}
     runs-on: macos-26
-    timeout-minutes: 15
+    timeout-minutes: 25
+    env:
+      CODE: ${{ needs.changes.outputs.code != 'false' }}
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - run: ./test.sh
-        if: ${{ needs.changes.outputs.code != 'false' }}
+      - name: Quick tests
+        if: ${{ env.CODE == 'true' }}
+        run: ./test.sh
       - name: The website can be made
         run: ./make-site.sh
-
-  app:
-    name: App
-    needs: changes
-    if: ${{ !cancelled() && needs.changes.outputs.code != 'false' }}
-    runs-on: macos-26
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - run: ./make-app.sh
+      - name: The app can be made
+        if: ${{ env.CODE == 'true' }}
+        run: ./make-app.sh
       - name: The Control Center buttons are inside
+        if: ${{ env.CODE == 'true' }}
         run: test -d DuoLight.app/Contents/PlugIns/DuoLightControls.appex
+      # Switches real windows through private parts of macOS, so a change in GitHub's machines can break it.
+      # Worth looking at when it fails, but it does not block merging.
+      - name: End to end
+        id: end
+        if: ${{ env.CODE == 'true' }}
+        continue-on-error: true
+        timeout-minutes: 8
+        run: swift run DuoLightChecks
+      - name: Say if End to end failed
+        if: ${{ steps.end.outcome == 'failure' }}
+        run: echo "::warning title=End to end failed::It does not block merging, but read its log before you merge."
