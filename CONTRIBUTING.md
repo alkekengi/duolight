@@ -72,6 +72,7 @@ Then move `DuoLight.app` to Applications yourself: `install.sh` clears the permi
 | `Resources` | The translations |
 | `Tools`, `Assets` | The icon, the texts of the website and the scripts that use them |
 | `site` | The website. The pages are made by `./make-site.sh`: do not edit them |
+| `wrangler.jsonc` | Tells Cloudflare to publish `site` |
 
 ### What matters here
 

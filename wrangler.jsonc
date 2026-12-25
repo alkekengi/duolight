@@ -1,0 +1,9 @@
+// Publishes the website with Cloudflare, each time main changes. There is no code to run: only the files in site.
+{
+  "name": "duolight",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
