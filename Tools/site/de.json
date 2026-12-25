@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 1,
+    "w": 5.31,
+    "wp": 3.5
+  },
+  "title": "DuoLight für Mac: dunkel für eine App, hell für den Rest",
+  "description": "Bewege auf deinem Mac ein Fenster, drücke dreimal die Leertaste, und nur diese App wird dunkel oder hell. Kostenlos und Open Source.",
+  "picture": "Der Name DuoLight in einem dunklen Raum, neben einer rundlichen Tischlampe, die leuchtet.",
+  "install": "Installieren",
+  "source": "Quellcode",
+  "h1": [
+    "Dunkel",
+    "für eine App,",
+    "hell",
+    "für den Rest."
+  ],
+  "lead": "Bewege ein Fenster, drücke dabei dreimal die Leertaste, und nur diese App ändert sich. Kostenlos und Open Source.",
+  "download": "Für Mac laden",
+  "homebrew": "Mit Homebrew",
+  "cord": "An der Schnur ziehen: Seite zwischen Hell und Dunkel wechseln",
+  "notes": "Notizen",
+  "calendar": "Kalender",
+  "pretend": "ein Fenster zum Ausprobieren",
+  "shopping": "Einkauf",
+  "list": [
+    "Zitronen",
+    "Kaffee, der gute",
+    "Glühbirne für den Flur",
+    "Etwas für Sonntag"
+  ],
+  "space": "Leertaste",
+  "start": "Bewege ein Fenster und drücke dabei dreimal die Leertaste, ohne loszulassen.",
+  "answers": [
+    [
+      "Nein, die App startet nicht neu.",
+      "Sie merkt es von selbst, in etwa einer halben Sekunde."
+    ],
+    [
+      "Nein, nichts wird umgekehrt.",
+      "Es ist der eigene Dunkelmodus der App. Fotos bleiben Fotos."
+    ],
+    [
+      "<b>Ja,</b> die Leertaste schreibt weiter Leerzeichen.",
+      "Den Kurzbefehl gibt es nur, während du ein Fenster bewegst."
+    ],
+    [
+      "Nein, nicht nur dieses Fenster.",
+      "Die ganze App ändert sich, bis du DuoLight beendest."
+    ],
+    [
+      "Nein, nicht jede App.",
+      "Apps mit eigener Einstellung für Hell oder Dunkel ignorieren DuoLight, bis sie dem System folgen."
+    ],
+    [
+      "<b>Ja,</b> ein Update könnte es stören.",
+      "DuoLight nutzt private Teile von macOS und wurde bisher nur mit macOS 26 getestet."
+    ],
+    [
+      "Nein, es spioniert dich nicht aus.",
+      "Es achtet nur auf die Tastatur, während du ein Fenster bewegst, und speichert oder sendet nichts. Es geht nur online, wenn du das Fenster „Über DuoLight“ öffnest, um nach einer neuen Version zu suchen."
+    ],
+    [
+      "<b>Ja,</b> es ist kostenlos.",
+      "Und <a data-repo href=\"#\">den Code kannst du lesen</a>."
+    ]
+  ],
+  "controls_title": "Auch im Kontroll&shy;zentrum.",
+  "controls_text": "Wähle in macOS 26 „Steuerelemente bearbeiten“ und suche nach DuoLight. Die Tasten funktionieren auch ohne das Symbol in der Menüleiste.",
+  "control_1": "Die App im Vordergrund, zwischen Hell und Dunkel.",
+  "control_2": "Der ganze Mac. Apps, die du anders eingestellt hast, bleiben so.",
+  "control_3": "Alle Apps sehen wieder aus wie der Mac.",
+  "control_4": "DuoLight ist nach der Anmeldung sofort bereit. Deine Auswahl beginnt von vorn.",
+  "control_5": "Die kleine Lampe oben, oder eben nicht.",
+  "turn_1": "Schalt",
+  "turn_2": "sie ein.",
+  "needs": "macOS 14 oder neuer, Apple Chip",
+  "then": "Dann in den Ordner „Programme“ bewegen.",
+  "copy": "Kopieren",
+  "first_title": "Beim ersten Öffnen",
+  "first_text": "Öffne sie einmal: macOS hält die App auf, weil sie nicht von Apple beglaubigt ist. Wähle unter „Systemeinstellungen“ → „Datenschutz &amp; Sicherheit“ <b>Dennoch öffnen</b> und aktiviere DuoLight dann unter <b>Bedienungshilfen</b>, damit es den Kurzbefehl bemerkt. Nach einem Update fragt macOS erneut danach.",
+  "disclaimer": "DuoLight ist ein unabhängiges Projekt ohne Verbindung zu Apple.",
+  "report": "Problem melden",
+  "languages_label": "Sprache",
+  "script": {
+    "week": [
+      "M",
+      "D",
+      "M",
+      "D",
+      "F",
+      "S",
+      "S"
+    ],
+    "copied": "Kopiert",
+    "selected": "Ausgewählt",
+    "light": "hell",
+    "dark": "dunkel",
+    "both": "Jetzt sind beide {value}.",
+    "one": "{app}: jetzt {value}. {other}: weiterhin {otherValue}.",
+    "all": "Der ganze Mac ist jetzt {value}, und die Fenster folgen.",
+    "kept": "Der ganze Mac ist jetzt {value}. {names}: deine Auswahl bleibt.",
+    "and": " und ",
+    "panel": "Einmal drücken öffnet das kleine Fenster: loslassen und auswählen.",
+    "late": "Halte das Fenster weiter fest, während du die Leertaste drückst.",
+    "watch": "Schau zu: ein Fenster bewegen, dann dreimal die Leertaste.",
+    "holding": "Weiter festhalten: Leertaste, Leertaste, Leertaste.",
+    "try": "Du bist dran: Bewege ein Fenster und drücke dabei dreimal die Leertaste. Oder zieh an der Schnur.",
+    "tryTouch": "Du bist dran: Bewege ein Fenster und tippe dann dreimal auf die Leertaste.",
+    "move": "Bewege das Fenster ein wenig, dann drücke die Leertaste.",
+    "send": "An meinen Mac senden"
+  }
+}

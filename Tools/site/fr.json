@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 1,
+    "w": 6.6,
+    "wp": 3.82
+  },
+  "title": "DuoLight pour Mac : sombre pour une app, clair pour les autres",
+  "description": "Faites glisser une fenêtre sur votre Mac, appuyez trois fois sur Espace, et seule cette app devient sombre ou claire. Gratuit et open source.",
+  "picture": "Le nom DuoLight dans une pièce sombre, à côté d’une lampe de table dodue et allumée.",
+  "install": "Installer",
+  "source": "Code source",
+  "h1": [
+    "Sombre",
+    "pour une app,",
+    "clair",
+    "pour les autres."
+  ],
+  "lead": "Faites glisser une fenêtre, appuyez trois fois sur Espace sans la lâcher, et seule cette app change. Gratuit et open source.",
+  "download": "Télécharger pour Mac",
+  "homebrew": "Utiliser Homebrew",
+  "cord": "Tirer le cordon : la page passe du clair au sombre et inversement",
+  "notes": "Notes",
+  "calendar": "Calendrier",
+  "pretend": "fausse fenêtre",
+  "shopping": "Courses",
+  "list": [
+    "Citrons",
+    "Café, le bon",
+    "Ampoule pour le couloir",
+    "Quelque chose pour dimanche"
+  ],
+  "space": "espace",
+  "start": "Faites glisser une fenêtre et, sans la lâcher, appuyez trois fois sur Espace.",
+  "answers": [
+    [
+      "Non, l’app ne redémarre pas.",
+      "Elle s’en aperçoit toute seule, en une demi-seconde environ."
+    ],
+    [
+      "Non, rien n’est inversé.",
+      "C’est le vrai mode sombre de l’app. Les photos restent des photos."
+    ],
+    [
+      "<b>Oui,</b> Espace écrit toujours des espaces.",
+      "Le raccourci n’existe que pendant que vous faites glisser une fenêtre."
+    ],
+    [
+      "Non, pas seulement cette fenêtre.",
+      "Toute l’app change, jusqu’à ce que vous quittiez DuoLight."
+    ],
+    [
+      "Non, pas toutes les apps.",
+      "Celles qui ont leur propre réglage clair ou sombre ignorent DuoLight, tant qu’elles ne suivent pas le système."
+    ],
+    [
+      "<b>Oui,</b> une mise à jour peut la casser.",
+      "Elle s’appuie sur des parties privées de macOS et n’a été testée que sur macOS 26 pour l’instant."
+    ],
+    [
+      "Non, elle ne vous espionne pas.",
+      "Elle n’écoute le clavier que pendant que vous déplacez une fenêtre, sans rien enregistrer ni envoyer. Elle ne se connecte que lorsque vous ouvrez la fenêtre À propos, pour chercher une nouvelle version."
+    ],
+    [
+      "<b>Oui,</b> c’est gratuit.",
+      "Et <a data-repo href=\"#\">le code est là, à lire</a>."
+    ]
+  ],
+  "controls_title": "Aussi dans le centre de contrôle.",
+  "controls_text": "Sur macOS 26, choisissez Modifier les commandes et cherchez DuoLight. Les boutons fonctionnent même sans l’icône dans la barre des menus.",
+  "control_1": "L’app au premier plan, du clair au sombre et inversement.",
+  "control_2": "Tout le Mac. Les apps que vous avez rendues différentes ne changent pas.",
+  "control_3": "Toutes les apps redeviennent comme le Mac.",
+  "control_4": "DuoLight est prête dès l’ouverture de session. Vos choix repartent de zéro.",
+  "control_5": "La petite lampe en haut, ou pas.",
+  "turn_1": "À vous",
+  "turn_2": "d’allumer.",
+  "needs": "macOS 14 ou ultérieur, puce Apple",
+  "then": "Puis placez-la dans Applications.",
+  "copy": "Copier",
+  "first_title": "À la première ouverture",
+  "first_text": "Ouvrez-la une fois : macOS la bloquera, car elle n’est pas notarisée par Apple. Dans Réglages Système → Confidentialité et sécurité, choisissez <b>Ouvrir quand même</b>, puis activez DuoLight dans <b>Accessibilité</b>, pour qu’elle puisse détecter le raccourci. Après une mise à jour, macOS le redemande.",
+  "disclaimer": "DuoLight est un projet indépendant, sans lien avec Apple.",
+  "report": "Signaler un problème",
+  "languages_label": "Langue",
+  "script": {
+    "week": [
+      "L",
+      "M",
+      "M",
+      "J",
+      "V",
+      "S",
+      "D"
+    ],
+    "copied": "Copié",
+    "selected": "Sélectionné",
+    "light": "clair",
+    "dark": "sombre",
+    "both": "Les deux sont maintenant en mode {value}.",
+    "one": "{app} : maintenant en mode {value}. {other} : toujours en mode {otherValue}.",
+    "all": "Tout le Mac est maintenant en mode {value}, et les fenêtres suivent.",
+    "kept": "Tout le Mac est maintenant en mode {value}. {names} : votre choix est conservé.",
+    "and": " et ",
+    "panel": "Une seule pression ouvre le panneau : lâchez et choisissez.",
+    "late": "Gardez la fenêtre en main pendant que vous appuyez sur Espace.",
+    "watch": "Regardez : faire glisser une fenêtre, puis trois fois Espace.",
+    "holding": "Sans la lâcher : Espace, Espace, Espace.",
+    "try": "À vous : faites glisser une fenêtre et appuyez trois fois sur Espace sans la lâcher. Ou tirez le cordon.",
+    "tryTouch": "À vous : déplacez une fenêtre, puis touchez trois fois Espace.",
+    "move": "Déplacez un peu la fenêtre, puis appuyez sur Espace.",
+    "send": "Envoyer à mon Mac"
+  }
+}

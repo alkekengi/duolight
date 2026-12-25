@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 1,
+    "w": 5.6,
+    "wp": 4.07
+  },
+  "title": "DuoLight per Mac: scuro per un’app, chiaro per le altre",
+  "description": "Trascina una finestra sul tuo Mac, premi Spazio tre volte e solo quell’app diventa scura o chiara. Gratis e open source.",
+  "picture": "Il nome DuoLight in una stanza buia, accanto a una lampada da tavolo paffuta e accesa.",
+  "install": "Installa",
+  "source": "Codice sorgente",
+  "h1": [
+    "Scuro",
+    "per un’app,",
+    "chiaro",
+    "per le altre."
+  ],
+  "lead": "Trascina una finestra, premi Spazio tre volte senza lasciarla e cambia solo quell’app. Gratis e open source.",
+  "download": "Scarica per Mac",
+  "homebrew": "Usa Homebrew",
+  "cord": "Tira il cordino: la pagina passa da chiara a scura e viceversa",
+  "notes": "Note",
+  "calendar": "Calendario",
+  "pretend": "finestra finta",
+  "shopping": "Spesa",
+  "list": [
+    "Limoni",
+    "Caffè, quello buono",
+    "Lampadina per il corridoio",
+    "Qualcosa per domenica"
+  ],
+  "space": "spazio",
+  "start": "Trascina una finestra e, senza lasciarla, premi Spazio tre volte.",
+  "answers": [
+    [
+      "No, l’app non si riavvia.",
+      "Se ne accorge da sola, in circa mezzo secondo."
+    ],
+    [
+      "No, non inverte i colori.",
+      "È l’aspetto scuro dell’app, quello vero. Le foto restano foto."
+    ],
+    [
+      "<b>Sì,</b> Spazio scrive ancora gli spazi.",
+      "La scorciatoia esiste solo mentre trascini una finestra."
+    ],
+    [
+      "No, non solo quella finestra.",
+      "Cambia tutta l’app, finché non chiudi DuoLight."
+    ],
+    [
+      "No, non tutte le app.",
+      "Quelle con una loro impostazione chiaro o scuro ignorano DuoLight, finché non le imposti come il sistema."
+    ],
+    [
+      "<b>Sì,</b> un aggiornamento può romperla.",
+      "Usa parti private di macOS, e per ora è stata provata solo su macOS 26."
+    ],
+    [
+      "No, non ti spia.",
+      "Ascolta la tastiera solo mentre sposti una finestra, e non salva né invia niente. Va online solo quando apri la finestra delle informazioni, per cercare una nuova versione."
+    ],
+    [
+      "<b>Sì,</b> è gratis.",
+      "E <a data-repo href=\"#\">il codice è lì da leggere</a>."
+    ]
+  ],
+  "controls_title": "Anche nel Centro di Controllo.",
+  "controls_text": "Su macOS 26, scegli Modifica controlli e cerca DuoLight. I bottoni funzionano anche senza l’icona nella barra dei menu.",
+  "control_1": "L’app in primo piano, da chiaro a scuro e viceversa.",
+  "control_2": "Tutto il Mac. Le app che hai reso diverse restano come sono.",
+  "control_3": "Tutte le app tornano come il Mac.",
+  "control_4": "DuoLight è pronta appena accedi. Le scelte ripartono da zero.",
+  "control_5": "La piccola lampada in alto, oppure no.",
+  "turn_1": "Ora",
+  "turn_2": "accendila.",
+  "needs": "macOS 14 o successivo, Apple silicon",
+  "then": "Poi spostala in Applicazioni.",
+  "copy": "Copia",
+  "first_title": "La prima volta che la apri",
+  "first_text": "Aprila una volta: macOS la bloccherà, perché non è autenticata da Apple. In Impostazioni di Sistema → Privacy e sicurezza scegli <b>Apri comunque</b>, poi attiva DuoLight in <b>Accessibilità</b>, così può accorgersi della scorciatoia. Dopo un aggiornamento, macOS lo chiede di nuovo.",
+  "disclaimer": "DuoLight è un progetto indipendente, non affiliato ad Apple.",
+  "report": "Segnala un problema",
+  "languages_label": "Lingua",
+  "script": {
+    "week": [
+      "L",
+      "M",
+      "M",
+      "G",
+      "V",
+      "S",
+      "D"
+    ],
+    "copied": "Copiato",
+    "selected": "Selezionato",
+    "light": "chiaro",
+    "dark": "scuro",
+    "both": "Ora hanno tutte e due l’aspetto {value}.",
+    "one": "{app} ora ha l’aspetto {value}. {other} resta con quello {otherValue}.",
+    "all": "Ora tutto il Mac è {value}, e le finestre lo seguono.",
+    "kept": "Ora tutto il Mac è {value}. {names}: resta la tua scelta.",
+    "and": " e ",
+    "panel": "Una pressione apre il pannello: lascia la finestra e scegli.",
+    "late": "Tieni ancora la finestra mentre premi Spazio.",
+    "watch": "Guarda: trascina una finestra, poi Spazio tre volte.",
+    "holding": "Sempre tenendola: Spazio, Spazio, Spazio.",
+    "try": "Tocca a te: trascina una finestra e premi Spazio tre volte senza lasciarla. O tira il cordino.",
+    "tryTouch": "Tocca a te: sposta una finestra, poi tocca Spazio tre volte.",
+    "move": "Sposta un po’ la finestra, poi premi Spazio.",
+    "send": "Invia al mio Mac"
+  }
+}

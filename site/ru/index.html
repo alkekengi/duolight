@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru" dir="ltr" style="--h: 1.0; --hp: 0.738; --w: 6.7; --wp: 4.62">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuoLight для Mac: одно приложение темное, остальные светлые</title>
+<meta name="description" content="Перетяните окно на Mac, трижды нажмите пробел, и только это приложение станет темным или светлым. Бесплатно, с открытым кодом.">
+<meta name="theme-color" content="#453CA0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DuoLight для Mac: одно приложение темное, остальные светлые">
+<meta property="og:description" content="Перетяните окно на Mac, трижды нажмите пробел, и только это приложение станет темным или светлым. Бесплатно, с открытым кодом.">
+<meta property="og:image" content="../social-preview.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Название DuoLight в темной комнате рядом с пухлой включенной настольной лампой.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../font/apfel-grotezk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<script>
+  // The page opens with the lamp on, because that is the picture the headline describes. Pull the cord to turn it off.
+  { let kept; try { kept = localStorage.getItem("lamp"); } catch {} document.documentElement.dataset.lamp = kept === "off" ? "off" : "on"; }
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 800 800"><path fill="currentColor" d="M260 589C260 562.4 244 539.4 221 529.4L221 470L634.8 470C643.3 470 651.8 468.7 659.9 466.2C704.7 452.4 729.9 404.8 716 359.9L631.1 84.6C615.6 34.3 569.1 0 516.4 0L283.6 0C230.9 0 184.4 34.3 168.9 84.6L84 359.9C81.4 368.1 80.2 376.5 80.2 385C80.2 431.9 118.2 470 165.2 470L169 470L169 529.4C146 539.4 130 562.4 130 589C130 624.9 159.1 654 195 654C230.9 654 260 624.9 260 589ZM610 750C610 722.4 587.6 700 560 700L446 700L446 530L354 530L354 700L240 700C212.4 700 190 722.4 190 750L190 750C190 777.6 212.4 800 240 800L560 800C585.9 800 607.2 780.3 609.7 755.1Z"/></symbol><defs>
+  <radialGradient id="rest"><stop stop-color="#1A0F3C" stop-opacity=".6"/><stop offset="1" stop-color="#1A0F3C" stop-opacity="0"/></radialGradient>
+</defs></svg>
+
+<div class="room">
+  <header>
+    <a class="brand" href="#top" id="top"><svg aria-hidden="true"><use href="#mark"/></svg>DuoLight</a>
+    <nav><a href="#install">Установка</a><a data-repo href="#">Исходный код</a></nav>
+  </header>
+
+  <div class="pitch">
+    <h1><span>Одно</span> <span>приложение темное,</span><br> <span>остальные</span> <span>светлые.</span></h1>
+    <div class="lead"><p>Перетягивайте окно, трижды нажмите пробел, не отпуская его, и изменится только это приложение. Бесплатно, с открытым кодом.</p>
+    <div class="actions"><a class="button download" data-repo="/releases/latest/download/DuoLight.zip" href="#">Загрузить для Mac<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10M5.5 8 10 12.5 14.5 8"/><path d="M3 17.5h14"/></svg></a><a class="button plain for-mac" href="#install">Через Homebrew</a></div></div>
+  </div>
+
+  <div class="scene" id="scene">
+    <div class="cone"></div>
+    <svg class="lamp" id="lamp" viewBox="165 130 670 770" aria-hidden="true">
+      <defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop/><stop offset="1"/></linearGradient></defs>
+      <g class="stand">
+        <g class="pull"><rect x="236" y="480" width="60" height="200"/><circle cx="266" cy="678" r="76"/></g>
+        <rect x="456" y="618" width="88" height="222"/><rect x="305" y="796" width="390" height="98" rx="49"/>
+      </g>
+      <path class="bulb" fill="url(#shade)" d="M500 560L280.5 560C235.2 560 198.5 523.3 198.5 478C198.5 468.8 200 459.7 203 451L289.3 203.8C304.7 159.6 346.3 130 393.1 130L606.9 130C653.7 130 695.3 159.6 710.7 203.8L797 451C811.9 493.8 789.3 540.5 746.6 555.4C737.9 558.5 728.7 560 719.5 560Z"/>
+    </svg>
+    <button class="cord" id="cord" aria-label="Потянуть за шнурок: переключить страницу между светлым и темным оформлением"></button>
+
+    <div class="window" id="notes" tabindex="0" role="group" aria-label="Заметки, окно для пробы" data-name="Заметки">
+      <div class="bar"><i></i><i></i><i></i><span>Заметки</span></div>
+      <div class="inside"><b>Покупки</b><ul><li>Лимоны</li><li>Кофе, тот самый</li><li>Лампочка в коридор</li><li>Что-нибудь на воскресенье</li></ul></div>
+    </div>
+    <div class="window" id="calendar" tabindex="0" role="group" aria-label="Календарь, окно для пробы" data-name="Календарь">
+      <div class="bar"><i></i><i></i><i></i><span>Календарь</span></div>
+      <div class="inside"><b id="month-name"></b><div class="month" id="month"></div></div>
+    </div>
+
+    <svg class="hand" id="hand" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 3v20l5.2-4.8 3.4 7.8 3.8-1.7-3.4-7.6H22Z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+
+    <div class="try">
+      <button class="space" id="space" tabindex="-1">пробел<i></i><i></i><i></i></button>
+      <p id="say" aria-live="polite">Перетягивайте окно и, не отпуская его, трижды нажмите пробел.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <ul class="answers">
+    <li><p class="say">Нет, приложение не перезапускается.</p><small>Оно само замечает перемену, примерно за полсекунды.</small></li>
+    <li><p class="say">Нет, цвета не инвертируются.</p><small>Это собственное темное оформление приложения. Фото остаются фото.</small></li>
+    <li><p class="say"><b>Да,</b> пробел по-прежнему ставит пробелы.</p><small>Сочетание работает, только пока Вы перетягиваете окно.</small></li>
+    <li><p class="say">Нет, не только это окно.</p><small>Меняется все приложение, пока Вы не завершите DuoLight.</small></li>
+    <li><p class="say">Нет, не каждое приложение.</p><small>Если у приложения своя настройка оформления, оно не слушает DuoLight, пока Вы не выберете в нем системный вариант.</small></li>
+    <li><p class="say"><b>Да,</b> обновление может все сломать.</p><small>DuoLight использует закрытые части macOS и пока проверен только на macOS 26.</small></li>
+    <li><p class="say">Нет, он не следит за Вами.</p><small>Он слушает клавиатуру, только пока Вы двигаете окно, и ничего не сохраняет и не отправляет. DuoLight выходит в сеть, только когда Вы открываете окно «О приложении», чтобы проверить новую версию.</small></li>
+    <li><p class="say"><b>Да,</b> это бесплатно.</p><small>И <a data-repo href="#">код можно прочитать</a>.</small></li>
+  </ul>
+
+  <section class="controls" id="controls">
+    <div><h2>И в Пункте управления.</h2><p>В macOS 26 выберите «Изменить настройки» и найдите DuoLight. Кнопки работают и без значка в строке меню.</p></div>
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg><p class="name">Сменить оформление приложения</p><small>Активное приложение: светлое или темное.</small></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path class="half" d="M12 3.4a8.6 8.6 0 0 0 0 17.2Z"/></svg><p class="name">Сменить оформление системы</p><small>Весь Mac. Приложения, которым Вы задали другое оформление, сохранят его.</small></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.2A8 8 0 1 1 4 12.6"/><path d="M4.6 3.6v5h5"/></svg><p class="name">Все приложения — как в системе</p><small>Все приложения снова выглядят как Mac.</small></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20.5V5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 18 5v15.5"/><path class="half" d="M8.6 5.8 13 7.6v11l-4.4 1.9Z"/></svg><p class="name">Открывать при входе</p><small>DuoLight готов сразу после входа. Ваш выбор начинается заново.</small></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="4.8" width="18.4" height="14.4" rx="2.6"/><path d="M2.8 9.2h18.4M14.5 7h.01M17.8 7h.01"/></svg><p class="name">Показывать в строке меню</p><small>Маленькая лампа наверху. Или без нее.</small></li>
+    </ul>
+  </section>
+
+  <section class="install" id="install">
+    <h2>Включите <span>свет.</span></h2>
+    <div class="ways">
+      <div><h3>macOS 14 или новее, чип Apple</h3><a class="button download" data-repo="/releases/latest/download/DuoLight.zip" href="#">Загрузить для Mac<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10M5.5 8 10 12.5 14.5 8"/><path d="M3 17.5h14"/></svg></a><p class="then">Затем переместите в «Программы».</p></div>
+      <div class="brew for-mac"><h3>Homebrew</h3><button class="button plain" id="copy">Копировать</button><pre id="brew" dir="ltr"></pre></div>
+      <h3 class="last">При первом открытии</h3>
+      <div class="last"><p>Откройте его один раз: macOS остановит DuoLight, потому что он не заверен Apple. Откройте «Системные настройки» → «Конфиденциальность и безопасность», нажмите <b>Все равно открыть</b>, затем включите DuoLight в разделе <b>Универсальный доступ</b>, чтобы он замечал сочетание клавиш. После обновления macOS попросит об этом снова.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="grain"></div>
+  <div class="desk">
+    <div class="laptop"><svg viewBox="0 0 500 298" aria-hidden="true">
+      <defs>
+        <clipPath id="screen"><rect x="53" y="9" width="394" height="250" rx="6"/></clipPath>
+        <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#9FB4E8"/><stop offset=".6" stop-color="#FFDCC8"/><stop offset="1" stop-color="#FFC3A6"/></linearGradient>
+        <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#0D0A2C"/><stop offset="1" stop-color="#4B348C"/></linearGradient>
+        <linearGradient id="h1" x1="0" x2="1" y2=".6"><stop stop-color="#8B7FDB"/><stop offset="1" stop-color="#2F2878"/></linearGradient>
+        <linearGradient id="h2" x1="0" x2="1" y2=".4"><stop stop-color="#C4507A"/><stop offset="1" stop-color="#F07C5E"/></linearGradient>
+        <linearGradient id="h3" x1="0" x2="1" y2=".5"><stop stop-color="#D9482F"/><stop offset="1" stop-color="#6B1F47"/></linearGradient>
+        <linearGradient id="alu" x2="0" y2="1"><stop stop-color="#E4DFF2"/><stop offset=".35" stop-color="#B5AED2"/><stop offset="1" stop-color="#6F67A0"/></linearGradient>
+      </defs>
+      <ellipse cx="250" cy="296" rx="262" ry="7" fill="url(#rest)"/>
+      <rect x="44" width="412" height="276" rx="13" fill="#0B0826"/><rect x="44.5" y=".5" width="411" height="275" rx="12.5" fill="none" stroke="#A79FCB" stroke-opacity=".55"/>
+      <g clip-path="url(#screen)">
+        <rect x="53" y="9" width="394" height="250" fill="url(#dusk)"/><rect class="day" x="53" y="9" width="394" height="250" fill="url(#dawn)"/>
+        <g transform="translate(53 9) scale(1.173 1.106) translate(-52 -12)"><path d="M52 158C104 146 140 104 196 112S290 158 388 126V238H52Z" fill="url(#h1)"/><path d="M52 176C120 158 168 206 238 190S340 154 388 166V238H52Z" fill="url(#h2)"/><path d="M52 206C124 188 196 226 262 218S352 194 388 200V238H52Z" fill="url(#h3)"/></g>
+        <g transform="translate(98 58) scale(1.12)"><rect width="124" height="92" rx="9" fill="#1E1E20"/><path d="M0 9a9 9 0 0 1 9-9h106a9 9 0 0 1 9 9v11H0Z" fill="#2C2C2F"/><g fill="#5C5C64"><rect x="12" y="34" width="54" height="7" rx="3.5" fill="#F2F2F4"/><rect x="12" y="50" width="96" height="5" rx="2.5"/><rect x="12" y="62" width="78" height="5" rx="2.5"/><rect x="12" y="74" width="88" height="5" rx="2.5"/></g><circle cx="12" cy="10" r="3.5" fill="#FF5F57"/><circle cx="23" cy="10" r="3.5" fill="#FEBC2E"/><circle cx="34" cy="10" r="3.5" fill="#28C840"/></g>
+        <g transform="translate(264 92) scale(1.12)"><rect width="124" height="92" rx="9" fill="#fff"/><path d="M0 9a9 9 0 0 1 9-9h106a9 9 0 0 1 9 9v11H0Z" fill="#EDEDF0"/><g fill="#C9C9D0"><rect x="12" y="34" width="54" height="7" rx="3.5" fill="#26262B"/><rect x="12" y="50" width="96" height="5" rx="2.5"/><rect x="12" y="62" width="78" height="5" rx="2.5"/><rect x="12" y="74" width="88" height="5" rx="2.5"/></g><circle cx="12" cy="10" r="3.5" fill="#FF5F57"/><circle cx="23" cy="10" r="3.5" fill="#FEBC2E"/><circle cx="34" cy="10" r="3.5" fill="#28C840"/></g>
+      </g>
+      <path d="M0 276H500V281C500 290 490 295 476 295H24C10 295 0 290 0 281Z" fill="url(#alu)"/><path d="M212 276H288C288 280 285 282 280 282H220C215 282 212 280 212 276Z" fill="#1F1A55" opacity=".35"/>
+    </svg></div>
+    <div class="light">
+      <div class="cone"></div>
+      <svg class="lamp" viewBox="165 130 670 764" aria-hidden="true">
+        <g class="stand"><g class="pull"><rect x="236" y="480" width="60" height="200"/><circle cx="266" cy="678" r="76"/></g><rect x="456" y="540" width="88" height="300"/><rect x="305" y="796" width="390" height="98" rx="49"/></g>
+        <path fill="url(#shade)" d="M500 560L280.5 560C235.2 560 198.5 523.3 198.5 478C198.5 468.8 200 459.7 203 451L289.3 203.8C304.7 159.6 346.3 130 393.1 130L606.9 130C653.7 130 695.3 159.6 710.7 203.8L797 451C811.9 493.8 789.3 540.5 746.6 555.4C737.9 558.5 728.7 560 719.5 560Z"/>
+      </svg>
+      <button class="cord" aria-label="Потянуть за шнурок: переключить страницу между светлым и темным оформлением"></button>
+    </div>
+  </div>
+  <div class="plank"></div>
+  <div class="foot"><span>DuoLight — независимый проект, не связанный с компанией Apple.</span><nav><a data-repo href="#">Исходный код</a><a data-repo="/issues/new/choose" href="#">Сообщить о проблеме</a><a data-repo="/blob/main/LICENSE" href="#">Apache 2.0</a></nav>
+    <nav class="languages" aria-label="Язык"><a href="../" lang="en" hreflang="en">English</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../hr/" lang="hr" hreflang="hr">Hrvatski</a><a href="../ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a><a href="../he/" lang="he" hreflang="he">עברית</a></nav></div>
+</footer>
+
+<script>const T = {"all":"Теперь на всем Mac {value} оформление, и окна следуют за ним.","and":" и ","autoButton":"Авто","both":"Теперь у обоих окон {value} оформление.","copied":"Готово","copy":"Копировать","dark":"темное","darkButton":"Темное","holding":"Не отпуская: пробел, пробел, пробел.","kept":"Теперь на всем Mac {value} оформление. {names}: Ваш выбор сохранен.","late":"Не отпускайте окно, пока нажимаете пробел.","light":"светлое","lightButton":"Светлое","move":"Немного сдвиньте окно, затем нажмите пробел.","one":"{app}: теперь {value} оформление. {other}: по-прежнему {otherValue}.","panel":"Одно нажатие открывает панель: отпустите окно и выберите.","selected":"Выделено","send":"Отправить на мой Mac","try":"Ваша очередь: перетягивайте окно и трижды нажмите пробел, не отпуская его. Или потяните за шнурок.","tryTouch":"Ваша очередь: сдвиньте окно и трижды коснитесь пробела.","watch":"Смотрите: перетягиваем окно и трижды нажимаем пробел.","week":["П","В","С","Ч","П","С","В"]};</script>
+<script src="../script.js"></script>
+</body>
+</html>
