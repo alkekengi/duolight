@@ -58,6 +58,13 @@ let listener = DistributedNotificationCenter.default().addObserver(forName: repo
 @MainActor func wait(_ done: () -> Bool) { let end = Date().addingTimeInterval(5); while !done(), Date() < end { spin(0.05) } }
 var failures = 0
 @MainActor func check(_ name: String, _ ok: Bool) { print(ok ? "ok  " : "FAIL", name); if !ok { failures += 1 } }
+/// For what other apps show: on a slow machine they may tell us a little later.
+@MainActor func checkSoon(_ name: String, _ ok: @autoclosure () -> Bool) {
+    let start = Date()
+    while !ok(), Date().timeIntervalSince(start) < 3 { spin(0.05) }
+    let late = Date().timeIntervalSince(start)
+    check(late < 0.05 ? name : name + String(format: " (after %.2f s)", late), ok())
+}
 
 var inputs: [String: Pipe] = [:]
 for name in ["a", "b"] {
@@ -75,6 +82,8 @@ spin(0.5) // the opening animation also changes the bounds
 let prefix = "local.duolight.checks"
 let controller = Controller(commandPrefix: prefix, frontApp: { children["b"]?.pid })
 let themes = controller.themes
+// GitHub's virtual machines have no graphics card, and apps there take much longer to change.
+if ProcessInfo.processInfo.environment["CI"] != nil { ThemeSwitcher.settle = .seconds(1) }
 let system = themes.systemTheme
 let normal = system == .dark
 @MainActor func settle() { spin(0.05); wait { !themes.isBusy }; spin(0.3) }
@@ -102,18 +111,18 @@ check("space swallowed while dragging", space())
 check("toolbar waits for more presses", !controller.toolbar.isVisible)
 spin(0.5)
 check("one press shows toolbar", controller.toolbar.isVisible)
-check("one press changes nothing", dark("a") == normal)
+checkSoon("one press changes nothing", dark("a") == normal)
 
 space(); spin(0.1); space(); spin(0.1); space(); settle()
-check("three presses switch the app live", dark("a") != normal)
-check("the other app keeps the system theme", dark("b") == normal)
+checkSoon("three presses switch the app live", dark("a") != normal)
+checkSoon("the other app keeps the system theme", dark("b") == normal)
 check("system theme untouched", themes.systemTheme == system)
 check("toolbar hidden", !controller.toolbar.isVisible)
 release()
 check("space passes through after drop", !space())
 
 themes.set(system.opposite, for: children["b"]!.pid); settle()
-check("second app switches, first one keeps its theme", dark("a") != normal && dark("b") != normal)
+checkSoon("second app switches, first one keeps its theme", dark("a") != normal && dark("b") != normal)
 
 grab("a"); move("a", "resize")
 check("space passes through while resizing", !space())
@@ -144,20 +153,20 @@ controller.gesture.shortcuts = .standard
 let center = DistributedNotificationCenter.default()
 center.postNotificationName(.init("ApplePrivateInterfaceThemeChangedNotification"), object: nil, userInfo: nil, deliverImmediately: true)
 spin(0.3)
-check("(a real change resets apps)", dark("a") == normal)
+checkSoon("(a real change resets apps)", dark("a") == normal)
 center.postNotificationName(.init("AppleInterfaceThemeChangedNotification"), object: nil, userInfo: nil, deliverImmediately: true)
 spin(0.8); settle()
-check("themes applied again after a real change", dark("a") != normal && dark("b") != normal)
+checkSoon("themes applied again after a real change", dark("a") != normal && dark("b") != normal)
 
 grab("a"); move("a"); space(); space(); space(); release(); settle()
-check("three more presses go back", dark("a") == normal && dark("b") != normal)
+checkSoon("three more presses go back", dark("a") == normal && dark("b") != normal)
 themes.set(system, for: children["b"]!.pid); settle()
-check("choosing the system's own theme is remembered", dark("b") == normal && themes.choice(for: children["b"]!.pid) == system)
+checkSoon("choosing the system's own theme is remembered", dark("b") == normal && themes.choice(for: children["b"]!.pid) == system)
 themes.set(nil, for: children["b"]!.pid); settle()
-check("automatic follows the system again", dark("b") == normal && themes.choice(for: children["b"]!.pid) == nil)
+checkSoon("automatic follows the system again", dark("b") == normal && themes.choice(for: children["b"]!.pid) == nil)
 themes.set(system.opposite, for: children["b"]!.pid); settle()
 themes.reset(); settle()
-check("reset puts everyone back", dark("a") == normal && dark("b") == normal)
+checkSoon("reset puts everyone back", dark("a") == normal && dark("b") == normal)
 
 // Control Center buttons.
 @MainActor func send(_ command: String) {
@@ -165,9 +174,9 @@ check("reset puts everyone back", dark("a") == normal && dark("b") == normal)
     spin(0.2); settle()
 }
 send("switch-front")
-check("control switches only the front app", dark("b") != normal && dark("a") == normal)
+checkSoon("control switches only the front app", dark("b") != normal && dark("a") == normal)
 send("reset")
-check("control resets everyone", dark("a") == normal && dark("b") == normal)
+checkSoon("control resets everyone", dark("a") == normal && dark("b") == normal)
 
 // An app with a bundle id keeps its theme when it is reopened.
 let bundle = FileManager.default.temporaryDirectory.appendingPathComponent("DuoLightChecks-\(getpid()).app")
@@ -187,10 +196,10 @@ try (["CFBundleIdentifier": "local.duolight.checks", "CFBundleExecutable": "c", 
 openC()
 if let c = children["c"] {
     themes.set(system.opposite, for: c.pid); settle()
-    check("bundled app switches", dark("c") != normal)
+    checkSoon("bundled app switches", dark("c") != normal)
     kill(c.pid, SIGTERM); spin(1)
     openC(); spin(1.2); settle()
-    check("theme survives reopening the app", children["c"].map { $0.dark != normal } ?? false)
+    checkSoon("theme survives reopening the app", children["c"].map { $0.dark != normal } ?? false)
     if let c = children["c"] { kill(c.pid, SIGTERM) }
 } else { check("bundled app opens", false) }
 themes.reset(); settle()

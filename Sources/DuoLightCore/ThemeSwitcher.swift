@@ -52,7 +52,7 @@ public final class ThemeSwitcher {
     private var running: NSKeyValueObservation?
 
     /// Time for the other apps, then for the chosen ones, to read the theme.
-    private static let settle: Duration = .milliseconds(250)
+    public static var settle: Duration = .milliseconds(250)
 
     public convenience init() { self.init(system: .real()) }
 
