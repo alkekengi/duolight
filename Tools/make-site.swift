@@ -2,11 +2,12 @@ import Foundation
 
 // Writes the website: one page for each language in Tools/site, all from Tools/site/page.html.
 // Names of buttons come from the app's own translations, so that they are always the same.
-// Usage: swift Tools/make-site.swift [https://the-address-of-the-site]
+// Usage: swift Tools/make-site.swift
 
 func stop(_ message: String) -> Never { print("error: \(message)"); exit(1) }
 
-let address = CommandLine.arguments.count > 1 ? CommandLine.arguments[1].trimmingCharacters(in: ["/"]) : ""
+/// Where the website is. Search engines and shared links only accept full addresses.
+let address = "https://duolight.alkekengi.workers.dev"
 let names = [("en", "English"), ("it", "Italiano"), ("nap", "Napulitano"), ("fr", "Français"),
              ("de", "Deutsch"), ("hr", "Hrvatski"), ("ru", "Русский"), ("he", "עברית")]
 // Neapolitan has its page, /nap/, but the footer and search engines do not point to it.
@@ -47,11 +48,9 @@ for (language, _) in names {
         return "<a href=\"\(link)\" lang=\"\(code)\" hreflang=\"\(code)\"\(code == language ? " aria-current=\"page\"" : "")>\(name)</a>"
     }.joined()
 
-    // Search engines and shared links only accept full addresses.
-    made["addresses"] = address.isEmpty ? "<meta property=\"og:image\" content=\"\(root)social-preview.jpg\">" :
-        (["<link rel=\"canonical\" href=\"\(address)/\(folder(language))\">"]
-         + listed.map { "<link rel=\"alternate\" hreflang=\"\($0.0)\" href=\"\(address)/\(folder($0.0))\">" }
-         + ["<link rel=\"alternate\" hreflang=\"x-default\" href=\"\(address)/\">",
+    made["addresses"] = (["<link rel=\"canonical\" href=\"\(address)/\(folder(language))\">"]
+            + listed.map { "<link rel=\"alternate\" hreflang=\"\($0.0)\" href=\"\(address)/\(folder($0.0))\">" }
+            + ["<link rel=\"alternate\" hreflang=\"x-default\" href=\"\(address)/\">",
             "<meta property=\"og:url\" content=\"\(address)/\(folder(language))\">",
             "<meta property=\"og:image\" content=\"\(address)/social-preview.jpg\">"]).joined(separator: "\n")
 
@@ -72,10 +71,7 @@ for (language, _) in names {
 }
 try? FileManager.default.removeItem(atPath: "site/404.html")
 try! FileManager.default.copyItem(atPath: "Tools/site/404.html", toPath: "site/404.html")
-if !address.isEmpty {
-    let pages = listed.map { "  <url><loc>\(address)/\(folder($0.0))</loc></url>" }.joined(separator: "\n")
-    try! "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\(pages)\n</urlset>\n".write(toFile: "site/sitemap.xml", atomically: true, encoding: .utf8)
-    try! "User-agent: *\nAllow: /\n\nSitemap: \(address)/sitemap.xml\n".write(toFile: "site/robots.txt", atomically: true, encoding: .utf8)
-}
+let pages = listed.map { "  <url><loc>\(address)/\(folder($0.0))</loc></url>" }.joined(separator: "\n")
+try! "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\(pages)\n</urlset>\n".write(toFile: "site/sitemap.xml", atomically: true, encoding: .utf8)
+try! "User-agent: *\nAllow: /\n\nSitemap: \(address)/sitemap.xml\n".write(toFile: "site/robots.txt", atomically: true, encoding: .utf8)
 print("OK -> site, \(names.count) languages")
-if address.isEmpty { print("No address given: shared links will not show the picture. Before going online: ./make-site.sh https://the-address") }
