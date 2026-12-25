@@ -1,0 +1,159 @@
+@font-face { font-family: "Apfel Grotezk"; src: url(font/apfel-grotezk.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+/* Apfel Grotezk has no Cyrillic or Hebrew. Downloaded only by the pages that need them. */
+@font-face { font-family: "Google Sans"; src: url(font/google-sans-cyrillic.woff2) format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Google Sans"; src: url(font/google-sans-hebrew.woff2) format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0307-0308, U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; }
+/* The page is the icon: a dark room above the shade, daylight below it. Colours from BRANDING.md. */
+:root {
+  --room: #453CA0; --night: #1F1A55; --stand: #2B2468;
+  --shade: #FF9678; --coral: #F0563D; --glow: #FFF4EC; --peach: #FFD3C0;
+  --page: var(--glow); --ink: var(--night); --soft: #57508A; --line: #1F1A5526; --metal: var(--stand); --field: #FFE6D9; --wall: var(--room); --yes: #D83F26;
+  --lamp: clamp(190px, min(25vw, 29svh), 380px);
+  --pad: clamp(20px, 5vw, 72px);
+  --rule: #1F1A5533; --beam: 60deg;   /* how far the light opens on each side of the lamp: both lamps follow it */
+}
+:root[data-lamp="off"] { --page: var(--night); --ink: var(--glow); --soft: #BDB6E6; --line: #FFF4EC2E; --metal: #4A41A6; --field: #2B2468; --wall: var(--night); --yes: var(--shade); --rule: #FFF4EC2E; }
+/* Printed grain, on every surface but never on text, windows or objects: --grain for colours, --speck for the paper. */
+:root { --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='3.4 0 0 0 -1.2 3.4 0 0 0 -1.2 3.4 0 0 0 -1.2 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+        --speck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.5 0 0 0 .8 1 0 0 0 .54 1.1 0 0 0 .49 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E"); }
+:root[data-lamp="off"] { --speck: none; }
+.grain, .room::before, .answers::before, .controls::before, .install::before, .foot::before { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: var(--grain); mix-blend-mode: soft-light; opacity: .4; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; transition: background-color .35s, color .35s; }
+h1, h2, h3, p { margin: 0; text-wrap: balance; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
+
+.room { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(690px, 100svh, 1080px); background: radial-gradient(110% 85% at 50% 72%, #0000 30%, #150F4A8C) var(--wall); transition: background-color .35s; color: var(--glow); }
+.room::after { content: ""; position: absolute; z-index: -2; inset: auto 0 0; height: 3px; background: var(--speck) var(--page); background-blend-mode: multiply; transition: background-color .35s; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px var(--pad); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 19px; text-decoration: none; }
+.brand svg { width: 28px; height: 28px; }
+nav { display: flex; gap: 26px; font-size: 16px; }
+nav a { text-decoration: none; } nav a:hover { text-decoration: underline; }
+.pitch { padding: clamp(10px, 2.6svh, 40px) var(--pad) clamp(16px, 3svh, 40px); }
+h1, .install h2, .controls h2, .name, .say, .button { font-family: "Apfel Grotezk", "Google Sans", "Helvetica Neue", Arial, sans-serif; font-weight: 500; }
+/* --h, --hp, --w and --wp fit the titles to each language: see "fit" in Tools/site. */
+h1 { font-size: calc(clamp(38px, min(6.4vw, 10.4svh), 112px) * var(--h)); line-height: .98; letter-spacing: -.04em; }
+.lead { margin-top: clamp(12px, 2.2svh, 26px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; font-size: clamp(17px, 1.4vw, 20px); color: #E3DDF6; }
+.actions { display: flex; flex-wrap: wrap; gap: 16px 36px; align-items: center; color: var(--glow); }
+/* A line of text on a rule, like an entry in a catalogue. Point at it and the rule gets thicker. */
+.button { display: inline-flex; align-items: center; justify-content: space-between; min-width: 270px; padding: 0 0 9px; border: 0; border-bottom: 1.5px solid; background: none; color: inherit;
+          font-size: 22px; line-height: 1.2; letter-spacing: -.01em; text-decoration: none; white-space: nowrap; cursor: pointer; transition: padding .2s, border-width .2s; }
+.button:hover { padding-bottom: 5.5px; border-bottom-width: 5px; }
+.button svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
+.button.plain { min-width: 0; }
+
+.scene { position: relative; flex: 1; min-height: max(var(--lamp) * 1.15 + 126px, var(--lamp) * .2 + 390px); }
+/* The light leaves the shade where it is widest and opens by --beam, whatever the size of the window. */
+.cone { --edge: calc(var(--lamp) * .425); --far: calc(var(--edge) + 3000px * tan(var(--beam)));
+        position: absolute; z-index: -2; inset: calc(var(--lamp) * .522) 0 -2px; background: var(--speck), linear-gradient(var(--peach), var(--glow) calc(var(--lamp) * .8)); background-blend-mode: multiply; transition: opacity .35s;
+        clip-path: polygon(calc(50% - var(--edge)) 0, calc(50% + var(--edge)) 0, calc(50% + var(--far)) 3000px, calc(50% - var(--far)) 3000px); }
+[data-lamp="off"] .cone { opacity: 0; }
+.lamp { position: absolute; top: 0; left: 50%; width: var(--lamp); transform: translateX(-50%); overflow: visible; }
+.lamp .stand { fill: var(--metal); transition: fill .35s; }
+#shade stop { stop-color: var(--shade); transition: stop-color .35s; } #shade stop + stop { stop-color: var(--coral); }
+[data-lamp="off"] #shade stop { stop-color: #B0586E; } [data-lamp="off"] #shade stop + stop { stop-color: #7D3059; }
+.cord { position: absolute; z-index: 1; border: 0; background: none; padding: 0; cursor: pointer; border-radius: 40px;
+        top: calc(var(--lamp) * .6); left: calc(50% - var(--lamp) * .48); width: calc(var(--lamp) * .26); height: calc(var(--lamp) * .36); }
+.lamp .pull { transform: translateY(var(--pull, 0)); transition: transform .5s cubic-bezier(.2, 2.6, .4, .8); } .pulling .pull { transition: none; } .cord { touch-action: none; }
+
+.window { position: absolute; width: clamp(290px, 26vw, 370px); border-radius: 11px; background: var(--w-bg); color: var(--w-ink); font-size: 14px; line-height: 1.45;
+          box-shadow: 0 0 0 1px #0000001f, 0 22px 44px -12px #0c093080; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab;
+          --w-bg: #fff; --w-bar: #F1F1F3; --w-ink: #26262B; --w-soft: #6B6B73; --w-line: #E2E2E6; }
+.window.dark { --w-bg: #1E1E20; --w-bar: #2C2C2F; --w-ink: #F2F2F4; --w-soft: #A2A2AA; --w-line: #3D3D43; }
+.window, .bar { transition: background-color .22s, color .22s, box-shadow .3s; }
+.window.held { cursor: grabbing; box-shadow: 0 0 0 1px #0000001f, 0 34px 60px -12px #0c0930a6; }
+.bar { display: flex; align-items: center; gap: 7px; height: 40px; padding: 0 14px; background: var(--w-bar); border-radius: 11px 11px 0 0; font-weight: 600; }
+.bar i { width: 12px; height: 12px; border-radius: 50%; background: #FF5F57; } .bar i + i { background: #FEBC2E; } .bar i + i + i { background: #28C840; }
+.bar span { flex: 1; text-align: center; margin-inline-end: 50px; }
+.inside { padding: 14px 20px 18px; min-height: 212px; }
+.inside b { display: block; font-size: 17px; margin-bottom: 8px; }
+.inside ul { list-style: none; margin: 0; padding: 0; } .inside li { padding: 6px 0; border-top: 1px solid var(--w-line); color: var(--w-soft); }
+.month { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; row-gap: 3px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.month span { padding: 3px 0; } .month.long { row-gap: 0; } .month.long span { padding: 2.5px 0; } .month .head { color: var(--w-soft); font-size: 11px; }
+.month .today { background: var(--coral); color: var(--night); font-weight: 700; border-radius: 5px; }
+#notes { right: calc(50% + var(--lamp) * .62); top: calc(var(--lamp) * .2); }
+#calendar { left: calc(50% + var(--lamp) * .62); top: calc(var(--lamp) * .2); }
+
+.panel { position: absolute; z-index: 9; left: 50%; top: 52px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 6px; border-radius: 14px; white-space: nowrap;
+         background: #4A4A4E; color: #fff; box-shadow: 0 10px 26px #0006; cursor: default; }
+.panel[hidden] { display: none; }
+.panel svg { width: 20px; height: 20px; margin: 0 8px; }
+.panel button { font: inherit; color: inherit; border: 0; background: none; padding: 7px 13px; border-radius: 9px; cursor: pointer; }
+.panel button:hover, .panel [aria-pressed="true"] { background: #6E6E73; }
+
+.try { position: absolute; left: 0; right: 0; bottom: 14px; pointer-events: none; padding: 0 var(--pad); text-align: center; color: var(--ink); transition: color .35s; }
+.try p { margin-top: 14px; min-height: 1.6em; font-size: 17px; }
+/* The space bar, drawn with one line. */
+.space { width: min(520px, 84vw); height: 46px; border: 1px solid; border-radius: 7px; background: none; color: inherit; font: 500 16px/1 "Apfel Grotezk", "Google Sans", "Helvetica Neue", Arial, sans-serif; pointer-events: auto; cursor: pointer; touch-action: manipulation; }
+.space i { display: inline-block; width: 7px; height: 7px; margin-inline-start: 7px; vertical-align: 2px; border: 1px solid; border-radius: 50%; } .space i:first-of-type { margin-inline-start: 12px; } .space i.on { background: currentColor; }
+.space.down, .space:active { transform: translateY(1px); background: #1F1A551F; } [data-lamp="off"] .space.down, [data-lamp="off"] .space:active { background: #FFF4EC24; }
+.hand { position: absolute; z-index: 99; left: 0; top: 0; width: 30px; height: 30px; pointer-events: none; opacity: 0; transition: opacity .3s; filter: drop-shadow(0 2px 3px #0006); }
+
+/* Plain answers, one after the other. */
+.answers { position: relative; isolation: isolate; background: var(--speck) var(--page); background-blend-mode: multiply; transition: background-color .35s; list-style: none; margin: -1px 0 0; padding: clamp(64px, 9vw, 130px) var(--pad) clamp(60px, 8vw, 120px); }
+.answers li { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 6px clamp(28px, 5vw, 72px); align-items: baseline; padding: clamp(16px, 1.7vw, 24px) 0; border-top: 1px solid var(--rule); } .answers li:last-child { border-bottom: 1px solid var(--rule); }
+.say { font-size: clamp(26px, 3vw, 46px); line-height: 1.08; letter-spacing: -.025em; text-wrap: balance; } .say b { font-weight: inherit; color: var(--yes); }
+.answers small { max-width: 30em; font-size: 17px; line-height: 1.45; color: var(--soft); text-wrap: pretty; }
+
+/* The buttons for Control Center, each with the symbol it has there. */
+.controls { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 36px clamp(28px, 5vw, 72px); background: var(--speck) var(--page); background-blend-mode: multiply; transition: background-color .35s; margin-top: -1px; padding: 0 var(--pad) clamp(64px, 9vw, 130px); }
+.controls h2 { font-size: clamp(38px, 5vw, 76px); line-height: 1; letter-spacing: -.035em; } .controls h2 + p { margin-top: 20px; max-width: 24em; color: var(--soft); text-wrap: pretty; }
+.controls ul { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+.controls li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 20px; align-items: center; padding: 16px 0; border-top: 1px solid var(--rule); }
+.controls svg { grid-row: span 2; width: 56px; height: 56px; padding: 15px; border-radius: 50%; background: var(--ink); color: var(--page); fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transition: background-color .35s, color .35s; }
+.controls svg use, .controls .half { stroke: none; } .controls .half { fill: currentColor; }
+.name { align-self: end; font-size: 22px; line-height: 1.25; letter-spacing: -.01em; } .controls small { align-self: start; font-size: 16px; line-height: 1.4; color: var(--soft); }
+
+/* Then you turn it on. */
+.install { position: relative; z-index: 1; background: var(--coral); color: var(--night); padding: clamp(48px, 6vw, 88px) var(--pad) clamp(52px, 6.6vw, 96px); }
+.install h2 { margin: 0 0 .32em; font-size: min((100vw - 2 * var(--pad)) / var(--w), 46svh); line-height: .9; letter-spacing: -.045em; white-space: nowrap; }
+.ways { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0 clamp(28px, 5vw, 72px); }
+.ways > * { margin: 0; padding: 20px 0 clamp(28px, 3vw, 44px); border-top: 1px solid #1F1A5566; text-wrap: pretty; } .ways h3 { font-size: 17px; font-weight: 600; line-height: 1.5; }
+.ways div > .button:not(.plain) { margin: 14px 0 16px; }
+.ways .last { padding-bottom: 0; } .ways .last p { max-width: 38em; }
+.brew { position: relative; } .brew pre { margin: 12px 0 0; font: clamp(14px, 1.2vw, 17px)/2 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.brew .button { position: absolute; inset-inline-end: 0; top: 20px; padding-bottom: 4px; font-size: 19px; } .brew .button:hover { padding-bottom: .5px; }
+.install :focus-visible { outline-color: var(--night); }
+
+/* Evening: the page ends on the desk where the lamp stands. Its cord works here too. */
+footer { --lamp: clamp(150px, 23vw, 340px); position: relative; isolation: isolate; overflow: hidden; margin-top: -2px; padding-top: clamp(56px, 8vw, 130px); background: var(--wall); color: var(--glow); transition: background-color .35s; }
+footer::before { content: ""; position: absolute; z-index: -4; inset: 0; background: linear-gradient(in oklab, #F0563D, #F0563D00 78%); transform-origin: top; transition: transform .5s; } [data-lamp="off"] footer::before { transform: scaleY(.55); }
+.desk { direction: ltr; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 0 calc(var(--pad) + 5vw) 0 calc(var(--pad) + 2vw); }
+.desk svg { display: block; overflow: visible; }
+.laptop { flex: 0 1 500px; min-width: 0; } .laptop svg { width: 100%; } .laptop .day { transition: opacity .35s; } [data-lamp="off"] .laptop .day { opacity: 0; }
+.light .cone { inset: calc(var(--lamp) * .522) -100vw -14px; }
+/* In the dark the metal gets darker, never see-through. */
+#alu stop { transition: stop-color .35s; } [data-lamp="off"] #alu stop { stop-color: #7C75AC; } [data-lamp="off"] #alu stop:nth-child(2) { stop-color: #5B5390; } [data-lamp="off"] #alu stop:nth-child(3) { stop-color: #39326C; }
+.light { position: relative; flex: none; width: var(--lamp); } .light .lamp { position: static; width: 100%; transform: none; }
+.plank { position: relative; z-index: -3; height: 14px; margin-top: -7px; background: #372E86; box-shadow: inset 0 1px 0 #FFFFFF24; }
+.foot { position: relative; isolation: isolate; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 26px var(--pad) 30px; background: linear-gradient(#17123F, #1F1A55 60%); font-size: 16px; color: #CFC8EE; } .foot nav { flex-wrap: wrap; gap: 8px 28px; }
+.foot .languages { flex: 1 0 100%; margin-top: 14px; padding-top: 18px; border-top: 1px solid #FFF4EC2E; } .languages [aria-current] { color: var(--glow); font-weight: 600; }
+
+@media (max-width: 900px) {
+  :root { --lamp: clamp(130px, min(34vw, 25svh), 280px); }
+  .scene { min-height: calc(var(--lamp) * 1.24 + 430px); }
+  .window { width: min(330px, 46vw); }
+  #notes { right: auto; left: 3vw; top: calc(var(--lamp) * 1.24); }
+  #calendar { left: auto; right: 3vw; top: calc(var(--lamp) * 1.24 + 34px); }
+  .controls { grid-template-columns: minmax(0, 1fr); }
+  .ways { grid-template-columns: minmax(0, 1fr); } .ways .last + .last { border-top: 0; padding-top: 0; } .ways .last:not(:last-child) { padding-bottom: 6px; }
+}
+@media (max-width: 560px) {
+  h1 { font-size: calc(12.8vw * var(--hp)); } .lead .button:not(.plain) { flex: 1 0 100%; } h1 br { display: none; } h1 span { display: block; }
+  .scene { min-height: calc(var(--lamp) * 1.1 + 450px); }
+  .window { width: 57vw; font-size: 12.5px; } .inside { padding: 10px 14px 12px; min-height: 0; } .bar { height: 34px; } .bar i { width: 10px; height: 10px; } .month { font-size: 11px; row-gap: 0; }
+  #notes { top: calc(var(--lamp) * 1.2); } #calendar { top: calc(var(--lamp) * 1.2 + 40px); }
+  .answers li { grid-template-columns: minmax(0, 1fr); }
+  .name { font-size: 20px; }
+  .install h2 { font-size: calc((100vw - 2 * var(--pad)) / var(--wp)); } .install h2 span { display: block; }
+  .brew pre { font-size: 13px; line-height: 1.8; }
+  footer { --lamp: clamp(116px, 38vw, 200px); padding-top: 80px; } .desk { padding: 0 var(--pad); }
+  .try p { min-height: 3.1em; }
+}
+@media (max-width: 560px), (hover: none) and (pointer: coarse) { .for-mac { display: none; } }   /* Homebrew is no use on a phone */
+@media (hover: none) and (pointer: coarse) { .then { display: none; } }   /* there the button sends the page to the Mac */
+@media (max-width: 400px) { nav { gap: 18px; font-size: 15px; } nav a { white-space: nowrap; } }
+@media (max-width: 350px) { header nav [data-repo] { display: none; } }   /* it is in the footer too */
+@media (prefers-reduced-motion: reduce) { *, html { transition: none !important; animation: none !important; scroll-behavior: auto; } }

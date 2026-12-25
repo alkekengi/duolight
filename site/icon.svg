@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>DuoLight</title>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#453CA0"/><stop offset="1" stop-color="#1F1A55"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FF9678"/><stop offset="1" stop-color="#F0563D"/></linearGradient>
+    <linearGradient id="glow" gradientUnits="userSpaceOnUse" x1="0" y1="560" x2="0" y2="1000"><stop stop-color="#FFF4EC"/><stop offset="1" stop-color="#FFD3C0"/></linearGradient>
+    <clipPath id="tile"><rect width="1000" height="1000" rx="226"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1000" height="1000" fill="url(#room)"/>
+    <path fill="url(#glow)" d="M215 480H785L1130 1060H-130Z"/>
+    <g fill="#2B2468">
+      <rect x="456" y="618" width="88" height="222"/>
+      <rect x="236" y="540" width="60" height="140"/>
+      <circle cx="266" cy="678" r="76"/>
+      <rect x="305" y="796" width="390" height="98" rx="49"/>
+    </g>
+    <path fill="url(#shade)" d="M500 560L280.5 560C235.2 560 198.5 523.3 198.5 478C198.5 468.8 200 459.7 203 451L289.3 203.8C304.7 159.6 346.3 130 393.1 130L606.9 130C653.7 130 695.3 159.6 710.7 203.8L797 451C811.9 493.8 789.3 540.5 746.6 555.4C737.9 558.5 728.7 560 719.5 560Z"/>
+  </g>
+</svg>

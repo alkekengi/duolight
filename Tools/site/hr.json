@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 0.926,
+    "w": 5.41,
+    "wp": 3.5
+  },
+  "title": "DuoLight za Mac: tamno za jednu aplikaciju, svijetlo za ostale",
+  "description": "Povucite prozor na Macu, tri puta pritisnite razmak i samo ta aplikacija postaje tamna ili svijetla. Besplatno i otvorenog koda.",
+  "picture": "Naziv DuoLight u tamnoj sobi, pokraj bucmaste stolne svjetiljke koja je upaljena.",
+  "install": "Instalacija",
+  "source": "Izvorni kod",
+  "h1": [
+    "Tamno",
+    "za jednu aplikaciju,",
+    "svijetlo",
+    "za ostale."
+  ],
+  "lead": "Povucite prozor, tri puta pritisnite razmak ne puštajući ga i mijenja se samo ta aplikacija. Besplatno i otvorenog koda.",
+  "download": "Preuzmi za Mac",
+  "homebrew": "Koristi Homebrew",
+  "cord": "Povucite uzicu: stranica prelazi iz svijetle u tamnu i obratno",
+  "notes": "Bilješke",
+  "calendar": "Kalendar",
+  "pretend": "prozor za isprobavanje",
+  "shopping": "Kupovina",
+  "list": [
+    "Limuni",
+    "Kava, ona dobra",
+    "Žarulja za hodnik",
+    "Nešto za nedjelju"
+  ],
+  "space": "razmak",
+  "start": "Povucite prozor i, ne puštajući ga, tri puta pritisnite razmak.",
+  "answers": [
+    [
+      "Ne, aplikacija se ne pokreće ponovno.",
+      "Sama primijeti promjenu, za otprilike pola sekunde."
+    ],
+    [
+      "Ne, boje se ne izokreću.",
+      "To je pravi tamni izgled same aplikacije. Fotografije ostaju fotografije."
+    ],
+    [
+      "<b>Da,</b> razmak i dalje piše razmake.",
+      "Prečac postoji samo dok povlačite prozor."
+    ],
+    [
+      "Ne, ne samo taj prozor.",
+      "Mijenja se cijela aplikacija, dok ne zatvorite DuoLight."
+    ],
+    [
+      "Ne, ne baš svaka aplikacija.",
+      "One s vlastitom postavkom svijetlog ili tamnog izgleda ne slušaju DuoLight dok ih ne postavite da prate sustav."
+    ],
+    [
+      "<b>Da,</b> ažuriranje bi ga moglo pokvariti.",
+      "Oslanja se na privatne dijelove macOS-a i zasad je isproban samo na sustavu macOS 26."
+    ],
+    [
+      "Ne, ne špijunira vas.",
+      "Tipkovnicu sluša samo dok pomičete prozor i ništa ne sprema ni ne šalje. Na internet ide samo kad otvorite prozor s informacijama, da potraži novu verziju."
+    ],
+    [
+      "<b>Da,</b> besplatan je.",
+      "A <a data-repo href=\"#\">kod možete i pročitati</a>."
+    ]
+  ],
+  "controls_title": "I u Kontrolnom centru.",
+  "controls_text": "U sustavu macOS 26 odaberite Uredi kontrole i potražite DuoLight. Tipke rade i bez ikone u traci s izbornicima.",
+  "control_1": "Aplikacija u prvom planu, između svijetlog i tamnog.",
+  "control_2": "Cijeli Mac. Aplikacije kojima ste dali drukčiji izgled zadržavaju ga.",
+  "control_3": "Sve aplikacije ponovno izgledaju kao Mac.",
+  "control_4": "DuoLight je spreman čim se prijavite. Vaši odabiri kreću ispočetka.",
+  "control_5": "Mala svjetiljka na vrhu, ili ne.",
+  "turn_1": "Sad je",
+  "turn_2": "upalite.",
+  "needs": "macOS 14 ili noviji, Apple čip",
+  "then": "Zatim ga premjestite u Aplikacije.",
+  "copy": "Kopiraj",
+  "first_title": "Prvo otvaranje",
+  "first_text": "Otvorite ga jednom: macOS će ga zaustaviti jer ga Apple nije ovjerio. U Postavkama sustava → Privatnost i sigurnost odaberite <b>Otvori svejedno</b>, a zatim uključite DuoLight pod <b>Pristupačnost</b> kako bi mogao primijetiti prečac. Nakon ažuriranja macOS to ponovno traži.",
+  "disclaimer": "DuoLight je neovisan projekt i nije povezan s Appleom.",
+  "report": "Prijavi problem",
+  "languages_label": "Jezik",
+  "script": {
+    "week": [
+      "P",
+      "U",
+      "S",
+      "Č",
+      "P",
+      "S",
+      "N"
+    ],
+    "copied": "Kopirano",
+    "selected": "Odabrano",
+    "light": "svijetli",
+    "dark": "tamni",
+    "both": "Sada oba prozora imaju {value} izgled.",
+    "one": "{app}: sada {value} izgled. {other}: i dalje {otherValue}.",
+    "all": "Cijeli Mac sada ima {value} izgled, a prozori ga prate.",
+    "kept": "Cijeli Mac sada ima {value} izgled. {names}: vaš odabir ostaje.",
+    "and": " i ",
+    "panel": "Jedan pritisak otvara ploču: pustite prozor i odaberite.",
+    "late": "Držite prozor dok pritišćete razmak.",
+    "watch": "Gledajte: povucite prozor, zatim tri puta razmak.",
+    "holding": "I dalje ga držite: razmak, razmak, razmak.",
+    "try": "Vi ste na redu: povucite prozor i tri puta pritisnite razmak ne puštajući ga. Ili povucite uzicu.",
+    "tryTouch": "Vi ste na redu: pomaknite prozor, zatim tri puta dodirnite razmak.",
+    "move": "Malo pomaknite prozor, zatim pritisnite razmak.",
+    "send": "Pošalji na moj Mac"
+  }
+}

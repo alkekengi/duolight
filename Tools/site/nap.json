@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 1,
+    "w": 5.61,
+    "wp": 4.23
+  },
+  "title": "DuoLight pe Mac: scuro pe n’app, chiaro pe ll’ate",
+  "description": "Trascina na fenesta ncopp’ô Mac, premme Spazio tre vote e sulo chell’app addeventa scura o chiara. È gratis e open source.",
+  "picture": "’O nomme DuoLight dint’a na stanza scura, vicino a na lampa chiatta e appicciata.",
+  "install": "Installa",
+  "source": "Codice",
+  "h1": [
+    "Scuro",
+    "pe n’app,",
+    "chiaro",
+    "pe ll’ate."
+  ],
+  "lead": "Trascina na fenesta, premme Spazio tre vote senza ’a lassà e cagna sulo chell’app. È gratis e open source.",
+  "download": "Scarreca pe Mac",
+  "homebrew": "Usa Homebrew",
+  "cord": "Tira ’o curdino: ’a paggena passa d’’o chiaro ô scuro e ô cuntrario",
+  "notes": "Note",
+  "calendar": "Calendario",
+  "pretend": "fenesta pe finta",
+  "shopping": "’A spesa",
+  "list": [
+    "Limune",
+    "Cafè, chillo buono",
+    "Na lampadina p’’o curreturo",
+    "Quaccosa pe dummeneca"
+  ],
+  "space": "spazio",
+  "start": "Trascina na fenesta e, senza ’a lassà, premme Spazio tre vote.",
+  "answers": [
+    [
+      "No, ll’app nun se riavvia.",
+      "Se n’addona essa sola, dint’a miezu secondo."
+    ],
+    [
+      "No, nun s’avotano ’e culure.",
+      "È ll’aspetto scuro ’e ll’app, chillo overo. ’E ffoto restano foto."
+    ],
+    [
+      "<b>Sì,</b> Spazio scrive ancora ’e spazie.",
+      "’A scorciatoia ce sta sulo quanno trascine na fenesta."
+    ],
+    [
+      "No, nun è sulo chella fenesta.",
+      "Cagna tutta ll’app, nfin’a quanno nun chiure DuoLight."
+    ],
+    [
+      "No, nun so’ tutte ll’app.",
+      "Chelle ca teneno na mpustazione lloro, chiaro o scuro, nun penzano a DuoLight, nfin’a quanno nun ’e miette comme ô sistema."
+    ],
+    [
+      "<b>Sì,</b> n’aggiornamento ’a pò scassà.",
+      "Usa piezze private ’e macOS, e pe mo è stata pruvata sulo ncopp’a macOS 26."
+    ],
+    [
+      "No, nun te sta spianno.",
+      "Sente ’a tastiera sulo quanno spuste na fenesta, e nun sarva e nun manna niente. Va online sulo quanno arape ’a fenesta d’’e nfurmazione, pe vedé si ce sta na versione nova."
+    ],
+    [
+      "<b>Sì,</b> è gratis.",
+      "E <a data-repo href=\"#\">’o codice sta llà, s’adda sulo leggere</a>."
+    ]
+  ],
+  "controls_title": "Pure dint’ô Centro di Controllo.",
+  "controls_text": "Ncopp’a macOS 26, scieglie Modifica controlli e cerca DuoLight. ’E buttune funzionano pure senza ’a lampa dint’â barra d’’e menu.",
+  "control_1": "Ll’app ca sta annanze, d’’o chiaro ô scuro e ô cuntrario.",
+  "control_2": "Tutto ’o Mac. Ll’app ca hê fatto diverse restano comme stanno.",
+  "control_3": "Tutte ll’app tornano comme ô Mac.",
+  "control_4": "DuoLight sta pronta appena trase. ’E scelte accumenciano ’a capo.",
+  "control_5": "’A lampa piccerella ncoppa, o no.",
+  "turn_1": "Mo",
+  "turn_2": "appicciala.",
+  "needs": "macOS 14 o cchiù nuovo, Apple silicon",
+  "then": "Po miettela dint’a Applicazioni.",
+  "copy": "Copia",
+  "first_title": "’A primma vota ca ll’arape",
+  "first_text": "Arapela na vota: macOS ’a ferma, pecché nun è autenticata ’a Apple. Dint’a Impostazioni di Sistema → Privacy e sicurezza scieglie <b>Apri comunque</b>, po appiccia DuoLight dint’a <b>Accessibilità</b>, accussì se pò addunà d’’a scorciatoia. Doppo n’aggiornamento, macOS ’o cerca n’ata vota.",
+  "disclaimer": "DuoLight è nu pruggetto indipendente, nun tene a che fà cu Apple.",
+  "report": "Dicce nu prubblema",
+  "languages_label": "Lengua",
+  "script": {
+    "week": [
+      "L",
+      "M",
+      "M",
+      "G",
+      "V",
+      "S",
+      "D"
+    ],
+    "copied": "Copiato",
+    "selected": "Scigliuto",
+    "light": "chiaro",
+    "dark": "scuro",
+    "both": "Mo teneno tutte e ddoje ll’aspetto {value}.",
+    "one": "{app} mo tene ll’aspetto {value}. {other} resta cu chillo {otherValue}.",
+    "all": "Mo tutto ’o Mac è {value}, e ’e ffeneste ’o vanno appriesso.",
+    "kept": "Mo tutto ’o Mac è {value}. {names}: resta chello ca hê scigliuto.",
+    "and": " e ",
+    "panel": "Na vota sola arape ’o pannello: lassa ’a fenesta e scieglie.",
+    "late": "Tiene ancora ’a fenesta mentre premme Spazio.",
+    "watch": "Guarda: trascina na fenesta, po Spazio tre vote.",
+    "holding": "Sempe tenennola: Spazio, Spazio, Spazio.",
+    "try": "Mo tocca a te: trascina na fenesta e premme Spazio tre vote senza ’a lassà. O tira ’o curdino.",
+    "tryTouch": "Mo tocca a te: spusta na fenesta, po tocca Spazio tre vote.",
+    "move": "Spusta nu poco ’a fenesta, po premme Spazio.",
+    "send": "Mannalo ô Mac mio"
+  }
+}

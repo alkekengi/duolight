@@ -1,0 +1,114 @@
+{
+  "fit": {
+    "h": 1,
+    "hp": 1,
+    "w": 3.82,
+    "wp": 3.5
+  },
+  "title": "DuoLight for Mac: dark mode for one app, light mode for the rest",
+  "description": "Drag a window on your Mac, press Space three times, and only that app turns dark or light. Free and open source.",
+  "picture": "The name DuoLight in a dark room, next to a chubby table lamp that is switched on.",
+  "install": "Install",
+  "source": "Source code",
+  "h1": [
+    "Dark mode",
+    "for one app,",
+    "light mode",
+    "for the rest."
+  ],
+  "lead": "Drag a window, press Space three times without letting go, and only that app changes. Free and open source.",
+  "download": "Download for Mac",
+  "homebrew": "Use Homebrew",
+  "cord": "Pull the cord: switch the page between light and dark",
+  "notes": "Notes",
+  "calendar": "Calendar",
+  "pretend": "a pretend window",
+  "shopping": "Shopping",
+  "list": [
+    "Lemons",
+    "Coffee, the good one",
+    "Light bulb for the hallway",
+    "Something for Sunday"
+  ],
+  "space": "space",
+  "start": "Drag a window and, without letting go, press Space three times.",
+  "answers": [
+    [
+      "No, the app does not restart.",
+      "It notices by itself, in about half a second."
+    ],
+    [
+      "No, nothing is inverted.",
+      "It is the app’s own dark mode. Photos stay photos."
+    ],
+    [
+      "<b>Yes,</b> Space still types spaces.",
+      "The shortcut only exists while you drag a window."
+    ],
+    [
+      "No, not just that window.",
+      "The whole app changes, until you quit DuoLight."
+    ],
+    [
+      "No, not every app.",
+      "One with its own light or dark setting ignores DuoLight, until you set it to follow the system."
+    ],
+    [
+      "<b>Yes,</b> an update could break it.",
+      "It relies on private parts of macOS, and so far it has only been tested on macOS 26."
+    ],
+    [
+      "No, it does not spy on you.",
+      "It listens to the keyboard only while you move a window, and stores or sends nothing. It goes online only when you open its About window, to look for a new version."
+    ],
+    [
+      "<b>Yes,</b> it is free.",
+      "And <a data-repo href=\"#\">the code is there to read</a>."
+    ]
+  ],
+  "controls_title": "Also in Control Center.",
+  "controls_text": "On macOS 26, choose Edit Controls and search for DuoLight. The buttons work even without the icon in the menu bar.",
+  "control_1": "The app in front, between light and dark.",
+  "control_2": "The whole Mac. The apps you made different keep their look.",
+  "control_3": "Every app goes back to how the Mac is.",
+  "control_4": "DuoLight is ready as soon as you log in. Your choices start afresh.",
+  "control_5": "The little lamp at the top, or not.",
+  "turn_1": "Turn",
+  "turn_2": "it on.",
+  "needs": "macOS 14 or later, Apple silicon",
+  "then": "Then move it to Applications.",
+  "copy": "Copy",
+  "first_title": "The first time you open it",
+  "first_text": "Open it once: macOS will stop it, because it is not notarized by Apple. In System Settings → Privacy &amp; Security choose <b>Open Anyway</b>, then turn DuoLight on under <b>Accessibility</b>, so that it can notice the shortcut. After an update, macOS asks for this again.",
+  "disclaimer": "DuoLight is an independent project, not affiliated with Apple.",
+  "report": "Report a problem",
+  "languages_label": "Language",
+  "script": {
+    "week": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+    ],
+    "copied": "Copied",
+    "selected": "Selected",
+    "light": "light",
+    "dark": "dark",
+    "both": "Now both are {value}.",
+    "one": "{app} is {value} now. {other} stayed {otherValue}.",
+    "all": "The whole Mac is {value} now, and the windows follow.",
+    "kept": "The whole Mac is {value} now. {names} kept your choice.",
+    "and": " and ",
+    "panel": "One press opens the panel: let go and choose.",
+    "late": "Keep holding the window while you press Space.",
+    "watch": "Watch: drag a window, then Space three times.",
+    "holding": "Still holding it: Space, Space, Space.",
+    "try": "Your turn: drag a window and press Space three times without letting go. Or pull the cord.",
+    "tryTouch": "Your turn: move a window, then tap Space three times.",
+    "move": "Move the window a little, then press Space.",
+    "send": "Send to my Mac"
+  }
+}
