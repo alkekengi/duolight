@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to use DuoLight
+    url: https://github.com/owanesh/duolight#use-it
+    about: The shortcuts, the settings and what is good to know. Still stuck? Open a blank issue and ask.
+  - name: A security problem
+    url: https://github.com/owanesh/duolight/security/advisories/new
+    about: Please report it here, in private.
