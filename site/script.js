@@ -122,6 +122,8 @@ function pull() {
   const kept = [...chosen.keys()].map((w) => w.dataset.name);
   say(fill(kept.length ? T.kept : T.all, { value: T[system()], names: kept.join(T.and) }));
 }
+const sight = new IntersectionObserver((seen) => { for (const s of seen) s.target.classList.toggle("away", !s.isIntersecting); });
+for (const s of document.querySelectorAll(".room, .answers, .controls, footer")) sight.observe(s);
 // The cord follows the hand, and clicks at the bottom.
 for (const cord of document.querySelectorAll(".cord")) {
 const lamp = cord.parentElement.querySelector(".lamp"), stretch = (v) => lamp.style.setProperty("--pull", `${v}px`);
