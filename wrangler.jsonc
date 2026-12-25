@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
-  }
+  },
+  // Lets Cloudflare make a copy of the website for each pull request.
+  "previews": {}
 }

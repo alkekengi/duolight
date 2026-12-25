@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duolight.alkekengi.workers.dev/sitemap.xml
