@@ -41,6 +41,13 @@ The first time:
 2. In **System Settings → Privacy & Security**, choose **Open Anyway**.
 3. In the same place, turn on DuoLight under **Accessibility**. It needs this to notice the shortcut while you drag.
 
+If you prefer the Terminal, this command replaces the first two steps. macOS marks what you download as in quarantine,
+and this removes the mark from DuoLight only. It also skips the check by macOS, so use it only if you downloaded DuoLight from here:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/DuoLight.app
+```
+
 <details>
 <summary><b>Build it yourself</b></summary>
 
@@ -145,6 +152,10 @@ DuoLight uses that announcement, in about half a second:
 
 When the system itself changes, for example at sunset, DuoLight does this again for the apps you chose.
 The code is in [`ThemeSwitcher.swift`](Sources/DuoLightCore/ThemeSwitcher.swift).
+
+**Before DuoLight** there was [Gray](https://github.com/zenangst/Gray), by Christoffer Winterkvist, which also gives each app its own appearance.
+Gray restarts the app to change it, and the choice stays. DuoLight changes it while you use the app, until you quit DuoLight.
+The two projects are not related.
 
 ## Contribute
 
