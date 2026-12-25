@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <title>DuoLight: drag a window, press Space three times, and only that app turns dark</title>
+  <style>
+    /* Without animations this is the end of the story: one window dark, the other light. */
+    @media (prefers-reduced-motion: no-preference) {
+      .drag { animation: drag 9s ease-in-out infinite; }
+      .dark { animation: dark 9s linear infinite; }
+      .press { animation: press 9s linear infinite; }
+      .key .cap { animation: 9s linear infinite; }
+      .k1 .cap { animation-name: k1; }
+      .k2 .cap { animation-name: k2; }
+      .k3 .cap { animation-name: k3; }
+    }
+    @keyframes drag { 0%, 8% { transform: translate(-60px, 44px); } 28%, 88% { transform: none; } 98%, 100% { transform: translate(-60px, 44px); } }
+    @keyframes dark { 0%, 45% { opacity: 0; } 48%, 90% { opacity: 1; } 94%, 100% { opacity: 0; } }
+    @keyframes press { 0%, 5% { opacity: 0; } 7%, 56% { opacity: 1; } 59%, 100% { opacity: 0; } }
+    @keyframes k1 { 0%, 32% { transform: none; } 33.5% { transform: translateY(5px); } 35%, 100% { transform: none; } }
+    @keyframes k2 { 0%, 36.5% { transform: none; } 38% { transform: translateY(5px); } 39.5%, 100% { transform: none; } }
+    @keyframes k3 { 0%, 41% { transform: none; } 42.5% { transform: translateY(5px); } 44%, 100% { transform: none; } }
+  </style>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#453CA0"/><stop offset="1" stop-color="#1F1A55"/></linearGradient>
+    <clipPath id="tile"><rect width="1200" height="600" rx="36"/></clipPath>
+    <clipPath id="window"><rect width="440" height="290" rx="16"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0C0930" flood-opacity=".5"/></filter>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1200" height="600" fill="url(#room)"/>
+    <g transform="translate(660 76)" filter="url(#shadow)">
+      <g clip-path="url(#window)">
+        <rect width="440" height="290" fill="#FFFFFF"/>
+        <rect width="146" height="290" fill="#F7F7F9"/>
+        <rect width="440" height="46" fill="#F1F1F3"/>
+        <circle cx="25" cy="23" r="6.5" fill="#FF5F57"/><circle cx="47" cy="23" r="6.5" fill="#FEBC2E"/><circle cx="69" cy="23" r="6.5" fill="#28C840"/>
+        <text x="220" y="29" text-anchor="middle" font-size="16" font-weight="600" fill="#26262B">Calendar</text>
+        <rect x="14" y="94" width="118" height="33" rx="8" fill="#E3E3E8"/>
+        <rect x="172" y="74" width="130" height="16" rx="8" fill="#26262B"/>
+        <g fill="#D9D9DE"><rect x="172" y="112" width="230" height="10" rx="5"/><rect x="172" y="138" width="200" height="10" rx="5"/><rect x="172" y="164" width="216" height="10" rx="5"/><rect x="172" y="190" width="150" height="10" rx="5"/><rect x="172" y="228" width="222" height="10" rx="5"/><rect x="172" y="254" width="176" height="10" rx="5"/><rect x="26" y="106" width="70" height="9" rx="4.5"/><rect x="26" y="136" width="84" height="9" rx="4.5"/><rect x="26" y="166" width="60" height="9" rx="4.5"/></g>
+      </g>
+    </g>
+    <g class="drag">
+      <g transform="translate(170 116)">
+        <g filter="url(#shadow)"><g clip-path="url(#window)">
+        <rect width="440" height="290" fill="#FFFFFF"/>
+        <rect width="146" height="290" fill="#F7F7F9"/>
+        <rect width="440" height="46" fill="#F1F1F3"/>
+        <circle cx="25" cy="23" r="6.5" fill="#FF5F57"/><circle cx="47" cy="23" r="6.5" fill="#FEBC2E"/><circle cx="69" cy="23" r="6.5" fill="#28C840"/>
+        <text x="220" y="29" text-anchor="middle" font-size="16" font-weight="600" fill="#26262B">Notes</text>
+        <rect x="14" y="94" width="118" height="33" rx="8" fill="#E3E3E8"/>
+        <rect x="172" y="74" width="130" height="16" rx="8" fill="#26262B"/>
+        <g fill="#D9D9DE"><rect x="172" y="112" width="230" height="10" rx="5"/><rect x="172" y="138" width="200" height="10" rx="5"/><rect x="172" y="164" width="216" height="10" rx="5"/><rect x="172" y="190" width="150" height="10" rx="5"/><rect x="172" y="228" width="222" height="10" rx="5"/><rect x="172" y="254" width="176" height="10" rx="5"/><rect x="26" y="106" width="70" height="9" rx="4.5"/><rect x="26" y="136" width="84" height="9" rx="4.5"/><rect x="26" y="166" width="60" height="9" rx="4.5"/></g>
+      </g></g>
+        <g class="dark"><g clip-path="url(#window)">
+        <rect width="440" height="290" fill="#1E1E20"/>
+        <rect width="146" height="290" fill="#262629"/>
+        <rect width="440" height="46" fill="#2C2C2F"/>
+        <circle cx="25" cy="23" r="6.5" fill="#FF5F57"/><circle cx="47" cy="23" r="6.5" fill="#FEBC2E"/><circle cx="69" cy="23" r="6.5" fill="#28C840"/>
+        <text x="220" y="29" text-anchor="middle" font-size="16" font-weight="600" fill="#F2F2F4">Notes</text>
+        <rect x="14" y="94" width="118" height="33" rx="8" fill="#3D3D43"/>
+        <rect x="172" y="74" width="130" height="16" rx="8" fill="#F2F2F4"/>
+        <g fill="#48484D"><rect x="172" y="112" width="230" height="10" rx="5"/><rect x="172" y="138" width="200" height="10" rx="5"/><rect x="172" y="164" width="216" height="10" rx="5"/><rect x="172" y="190" width="150" height="10" rx="5"/><rect x="172" y="228" width="222" height="10" rx="5"/><rect x="172" y="254" width="176" height="10" rx="5"/><rect x="26" y="106" width="70" height="9" rx="4.5"/><rect x="26" y="136" width="84" height="9" rx="4.5"/><rect x="26" y="166" width="60" height="9" rx="4.5"/></g>
+      </g></g>
+        <g transform="translate(296 22)">
+          <circle class="press" r="20" fill="#F0563D" fill-opacity=".45"/>
+          <path d="M0 0V25L6.200 19.500L10.200 28.800L14.600 26.900L10.700 17.800L18.800 17.300Z" fill="#111" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(385 486)"><g transform="translate(0 0)"><g class="key k1">
+        <rect y="5" width="130" height="50" rx="12" fill="#15113D"/><rect class="cap" width="130" height="50" rx="12" fill="#FFF4EC"/><text class="cap" x="65" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#2B2468">space</text>
+      </g></g><g transform="translate(150 0)"><g class="key k2">
+        <rect y="5" width="130" height="50" rx="12" fill="#15113D"/><rect class="cap" width="130" height="50" rx="12" fill="#FFF4EC"/><text class="cap" x="65" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#2B2468">space</text>
+      </g></g><g transform="translate(300 0)"><g class="key k3">
+        <rect y="5" width="130" height="50" rx="12" fill="#15113D"/><rect class="cap" width="130" height="50" rx="12" fill="#FFF4EC"/><text class="cap" x="65" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#2B2468">space</text>
+      </g></g></g>
+  </g>
+</svg>
