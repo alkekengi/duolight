@@ -1,0 +1,26 @@
+name: A translation
+description: A word that sounds wrong, or a language you would like to add.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can also [change the translation yourself](https://github.com/alkekengi/duolight/blob/main/CONTRIBUTING.md#improve-a-translation), without installing anything.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Italian
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What does it say now?
+      description: Copy the text, or say where you saw it. Leave this empty for a new language.
+  - type: textarea
+    id: better
+    attributes:
+      label: What should it say?
+      description: If macOS uses another word for the same thing, tell us where. For a new language, tell us if you can translate it.
+    validations:
+      required: true

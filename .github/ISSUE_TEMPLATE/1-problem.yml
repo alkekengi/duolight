@@ -1,0 +1,59 @@
+name: Something does not work
+description: An app does not switch, looks wrong, or DuoLight misbehaves.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. Two things to try first:
+
+        - **Nothing happens at all?** Turn DuoLight on in System Settings → Privacy & Security → Accessibility. After an update, remove the old DuoLight from that list first.
+        - **Only one app ignores it?** Look for a light or dark setting inside that app, and set it to follow the system.
+        - **It stopped after a macOS update?** Look at the [open issues](https://github.com/alkekengi/duolight/issues) first, and add your macOS version there.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw. Screenshots help, but check that they show nothing private.
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app were you switching?
+      description: With its version, if you know it. Leave this empty if the problem is not about one app.
+      placeholder: Notes 4.12
+  - type: dropdown
+    id: own-setting
+    attributes:
+      label: Does that app have its own light or dark setting?
+      options:
+        - "No"
+        - "Yes, and it follows the system"
+        - "Yes, and it is fixed on light or dark"
+        - "I do not know"
+  - type: dropdown
+    id: reset
+    attributes:
+      label: Does “All Apps Match System” put it right?
+      description: It is in the menu of the lamp, in the menu bar.
+      options:
+        - "Yes"
+        - "No"
+        - "I have not tried"
+  - type: input
+    id: duolight
+    attributes:
+      label: DuoLight version
+      description: Menu bar lamp → About DuoLight.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: Apple menu → About This Mac.
+      placeholder: "26.1"
+    validations:
+      required: true
