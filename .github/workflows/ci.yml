@@ -14,9 +14,31 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # Macs on GitHub can take ten minutes to arrive, so they are only asked for when the change needs them.
+  # A skipped job counts as passed. If this one fails its answers are empty, which is not "false": everything runs.
+  changes:
+    name: What changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      code: ${{ steps.look.outputs.code }}
+      site: ${{ steps.look.outputs.site }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - id: look
+        shell: bash   # stops if the script fails, not only if tee does
+        env:
+          BEFORE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || github.event.before }}
+        run: ./.github/what-changed.sh "$BEFORE" | tee -a "$GITHUB_OUTPUT"
+
   # "Tests" and "App" must pass before merging: .github/main-ruleset.json calls them by name.
   tests:
     name: Tests
+    needs: changes
+    if: ${{ !cancelled() && (needs.changes.outputs.code != 'false' || needs.changes.outputs.site != 'false') }}
     runs-on: macos-26
     timeout-minutes: 15
     steps:
@@ -24,11 +46,14 @@ jobs:
         with:
           persist-credentials: false
       - run: ./test.sh
+        if: ${{ needs.changes.outputs.code != 'false' }}
       - name: The website can be made
         run: ./make-site.sh
 
   app:
     name: App
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.code != 'false' }}
     runs-on: macos-26
     timeout-minutes: 20
     steps:

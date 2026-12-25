@@ -17,8 +17,29 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # The same as in ci.yml: no Mac for a change that is only text or website.
+  changes:
+    name: What changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      code: ${{ steps.look.outputs.code }}
+      site: ${{ steps.look.outputs.site }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - id: look
+        shell: bash   # stops if the script fails, not only if tee does
+        env:
+          BEFORE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || github.event.before }}
+        run: ./.github/what-changed.sh "$BEFORE" | tee -a "$GITHUB_OUTPUT"
+
   end-to-end:
     name: End to end
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.code != 'false' }}
     runs-on: macos-26
     timeout-minutes: 15
     steps:
