@@ -92,7 +92,7 @@ For something big, open an issue first, so that we can agree before you spend yo
 - has a screenshot, light and dark, if it changes something you can see
 
 Nobody pushes straight to `main`, maintainers included: every change goes through a pull request, and GitHub lets it in only when
-**Tests** and **App** pass. **End to end** runs too, but does not block: it depends on private parts of macOS that may differ on GitHub's machines.
+**Tests** passes. Its **End to end** step does not block, it only leaves a warning: it depends on private parts of macOS that may differ on GitHub's machines.
 
 Commit titles say what the commit does, like an order: `Translate into Spanish`, `Add Control Center buttons`.
 
