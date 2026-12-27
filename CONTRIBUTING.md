@@ -71,6 +71,7 @@ Then move `DuoLight.app` to Applications yourself: `install.sh` clears the permi
 | `Controls` | The Control Center buttons |
 | `Resources` | The translations |
 | `Tools`, `Assets` | The icon, the texts of the website and the scripts that use them |
+| `Installer` | The look of the installer that `./make-dmg.sh` makes |
 | `site` | The website. The pages are made by `./make-site.sh`: do not edit them |
 | `wrangler.jsonc` | Tells Cloudflare to publish `site` |
 
@@ -100,8 +101,8 @@ Commit titles say what the commit does, like an order: `Translate into Spanish`,
 
 For maintainers:
 
-1. Run `./make-release.sh 0.2.0`. It makes the zip. If you have [`homebrew-tap`](https://github.com/alkekengi/homebrew-tap) next to this folder it also updates the cask there, otherwise it prints what to write in it.
-2. Publish a GitHub release tagged `v0.2.0` with that same zip, and `DuoLight.zip` too: the website links to it.
+1. Run `./make-release.sh 0.2.0`. It makes the zip and the installer. If you have [`homebrew-tap`](https://github.com/alkekengi/homebrew-tap) next to this folder it also updates the cask there, otherwise it prints what to write in it.
+2. Publish a GitHub release tagged `v0.2.0` with that same zip, `DuoLight.zip` and `DuoLight.dmg`: the website and the README link to the installer.
 3. Push the cask in `homebrew-tap`. Not before the release: Homebrew could not download it.
 
 Older versions offer the new one in **About DuoLight**.

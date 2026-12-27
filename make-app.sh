@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 # macOS caches Control Center buttons by build number: it must change every time.
 BUILD="$(date +%Y%m%d%H%M%S)"
 # The same number as the release tag on GitHub, without the "v".
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-0.1.1}"
 swift build -c release --product DuoLight
 BIN="$(swift build -c release --show-bin-path)/DuoLight"
 rm -rf DuoLight.app
@@ -24,7 +24,7 @@ cat > DuoLight.app/Contents/Info.plist <<'PLIST'
   <key>CFBundleExecutable</key><string>DuoLight</string>
   <key>CFBundleIconFile</key><string>DuoLight</string>
   <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>CFBundleShortVersionString</key><string>0.1.1</string>
   <key>CFBundleVersion</key><string>1</string>
   <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
   <key>LSMinimumSystemVersion</key><string>14.0</string>

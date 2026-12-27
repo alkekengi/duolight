@@ -32,7 +32,7 @@ You need macOS 14 or later and a Mac with Apple silicon. With [Homebrew](https:/
 brew install --cask alkekengi/tap/duolight
 ```
 
-Or download the zip from [Releases](https://github.com/alkekengi/duolight/releases) and move DuoLight to Applications.
+Or download [DuoLight.dmg](https://github.com/alkekengi/duolight/releases/latest/download/DuoLight.dmg), open it and drag DuoLight onto Applications.
 
 The first time:
 
