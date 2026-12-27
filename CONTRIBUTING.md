@@ -100,9 +100,9 @@ Commit titles say what the commit does, like an order: `Translate into Spanish`,
 
 For maintainers:
 
-1. Run `./make-release.sh 0.2.0`. It makes the zip and updates the [Homebrew cask](Casks/duolight.rb).
-2. Open a pull request with the cask and merge it.
-3. Right away, publish a GitHub release tagged `v0.2.0` with that same zip, and `DuoLight.zip` too: the website links to it. Until then Homebrew cannot download it.
+1. Run `./make-release.sh 0.2.0`. It makes the zip. If you have [`homebrew-tap`](https://github.com/alkekengi/homebrew-tap) next to this folder it also updates the cask there, otherwise it prints what to write in it.
+2. Publish a GitHub release tagged `v0.2.0` with that same zip, and `DuoLight.zip` too: the website links to it.
+3. Push the cask in `homebrew-tap`. Not before the release: Homebrew could not download it.
 
 Older versions offer the new one in **About DuoLight**.
 
