@@ -11,7 +11,8 @@ mkdir -p dist
 ZIP="dist/DuoLight-$VERSION.zip"
 rm -f "$ZIP"
 ditto -c -k --keepParent DuoLight.app "$ZIP"
-cp "$ZIP" dist/DuoLight.zip   # the same file, with the name the website links to
+cp "$ZIP" dist/DuoLight.zip   # the same file, with a name that never changes, for links
+./make-dmg.sh
 SHA="$(shasum -a 256 "$ZIP" | cut -d' ' -f1)"
 CASK="${TAP:-../homebrew-tap}/Casks/duolight.rb"
 if [ -f "$CASK" ]; then
@@ -21,4 +22,4 @@ else
   echo "No homebrew-tap here. Write in its Casks/duolight.rb: version \"$VERSION\", sha256 \"$SHA\""
 fi
 echo "OK -> $ZIP"
-echo "Publish release v$VERSION with exactly this zip, and dist/DuoLight.zip too. Then push the cask in homebrew-tap."
+echo "Publish release v$VERSION with exactly this zip, dist/DuoLight.zip and dist/DuoLight.dmg. Then push the cask in homebrew-tap."

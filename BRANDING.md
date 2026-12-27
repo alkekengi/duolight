@@ -91,3 +91,12 @@ If you publish your own version of DuoLight, give it another name and another ic
 
 The shape is in [`Lamp.swift`](Sources/DuoLightCore/Lamp.swift), the colours of the icon in [`make-icon.swift`](Tools/make-icon.swift).
 Run `./make-icon.sh` to redraw the app icon and the Control Center symbol, then update the files in `docs/brand` to match.
+
+The installer has the lamp too, drawn by [`background.swift`](Installer/background.swift). `<folder>` is any empty folder:
+
+```bash
+swift Installer/background.swift <folder>
+tiffutil -cathidpicheck <folder>/background.png <folder>/background@2x.png -out Installer/background.tiff
+```
+
+If the icons must move, [`layout.py`](Installer/layout.py) explains how.
