@@ -16,7 +16,7 @@ if (matchMedia("(hover: none) and (pointer: coarse)").matches) {   // a phone ca
     };
   }
 } else downloads[0].onclick = () => $("install").scrollIntoView();   // what to do next is written there
-$("brew").textContent = `brew tap ${REPO} https://github.com/${REPO}\nbrew install --cask ${REPO}/duolight`;
+$("brew").textContent = "brew install --cask alkekengi/tap/duolight";
 const label = (text) => $("copy").textContent = text;
 $("copy").onclick = async () => {
   try { await navigator.clipboard.writeText($("brew").textContent); label(T.copied); }

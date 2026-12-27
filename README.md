@@ -29,8 +29,7 @@ and that app alone turns dark, or light.
 You need macOS 14 or later and a Mac with Apple silicon. With [Homebrew](https://brew.sh):
 
 ```bash
-brew tap alkekengi/duolight https://github.com/alkekengi/duolight
-brew install --cask alkekengi/duolight/duolight
+brew install --cask alkekengi/tap/duolight
 ```
 
 Or download the zip from [Releases](https://github.com/alkekengi/duolight/releases) and move DuoLight to Applications.
