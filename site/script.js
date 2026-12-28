@@ -26,7 +26,7 @@ $("copy").onclick = async () => {
 // The calendar shows this month, with today marked. Weeks start on Sunday in Hebrew, on Monday elsewhere.
 const now = new Date(), year = now.getFullYear(), month = now.getMonth();
 const blank = (new Date(year, month, 1).getDay() - (root.lang === "he" ? 0 : 1) + 7) % 7;
-const monthName = now.toLocaleDateString([root.lang, "it"], { month: "long" });   // browsers do not know Neapolitan
+const monthName = now.toLocaleDateString(root.lang, { month: "long" });
 $("month-name").textContent = monthName[0].toLocaleUpperCase() + monthName.slice(1);
 $("month").classList.toggle("long", blank + new Date(year, month + 1, 0).getDate() > 35);   // six weeks
 $("month").innerHTML = T.week.map((d) => `<span class="head">${d}</span>`).join("") + "<span></span>".repeat(blank)

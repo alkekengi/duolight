@@ -10,7 +10,7 @@ code=false; site=false
 while IFS= read -r file; do
   case "$file" in
     "") ;;
-    site/*|Tools/site/*|Tools/make-site.swift|make-site.sh|wrangler.jsonc) site=true ;;
+    site/*|Tools/site/*|Tools/make-site.mjs|make-site.sh|wrangler.jsonc) site=true ;;
     *.md|docs/*|LICENSE|.github/ISSUE_TEMPLATE/*) ;;
     *) code=true ;;
   esac

@@ -34,7 +34,7 @@ You can edit the file on GitHub, without installing anything. Or [tell us what s
 **To add a language**, copy `Resources/en.lproj` to a folder with the code of your language and translate it.
 It then appears in Settings, and in the tests, by itself.
 
-**The website** has its own texts, in `Tools/site/<language>.json`. Edit only that file, on GitHub if you like: we make the pages, with `./make-site.sh`.
+**The website** has its own texts, in `Tools/site/<language>.json`. Edit only that file, on GitHub if you like: we make the pages, with `./make-site.sh`, which needs [Node](https://nodejs.org).
 Leave `fit` alone, it sizes the titles. For a new language, translate the app first, then copy `en.json`: we add it to the list.
 
 ## Change the code

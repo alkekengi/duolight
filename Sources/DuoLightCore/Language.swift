@@ -25,8 +25,6 @@ public enum Language {
 
     /// Each language in its own words.
     public static func name(_ code: String) -> String {
-        // macOS accepts Neapolitan but does not know what it calls itself.
-        if code == "nap" { return "Napulitano" }
         let locale = Locale(identifier: code)
         return (locale.localizedString(forIdentifier: code) ?? code).capitalized(with: locale)
     }
