@@ -2,6 +2,8 @@
 {
   "name": "duolight",
   "compatibility_date": "2026-12-24",
+  // The pages are not in git: this makes them before publishing.
+  "build": { "command": "node Tools/make-site.mjs" },
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"

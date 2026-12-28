@@ -34,7 +34,7 @@ You can edit the file on GitHub, without installing anything. Or [tell us what s
 **To add a language**, copy `Resources/en.lproj` to a folder with the code of your language and translate it.
 It then appears in Settings, and in the tests, by itself.
 
-**The website** has its own texts, in `Tools/site/<language>.json`. Edit only that file, on GitHub if you like: we make the pages, with `./make-site.sh`, which needs [Node](https://nodejs.org).
+**The website** has its own texts, in `Tools/site/<language>.json`. Edit only that file, on GitHub if you like: the pages are made when the website is published. To see them on your Mac run `./make-site.sh`, which needs [Node](https://nodejs.org).
 Leave `fit` alone, it sizes the titles. For a new language, translate the app first, then copy `en.json`: we add it to the list.
 
 ## Change the code
@@ -72,7 +72,7 @@ Then move `DuoLight.app` to Applications yourself: `install.sh` clears the permi
 | `Resources` | The translations |
 | `Tools`, `Assets` | The icon, the texts of the website and the scripts that use them |
 | `Installer` | The look of the installer that `./make-dmg.sh` makes |
-| `site` | The website. The pages are made by `./make-site.sh`: do not edit them |
+| `site` | The website. The pages are not in git: `./make-site.sh` makes them, here and on Cloudflare |
 | `wrangler.jsonc` | Tells Cloudflare to publish `site` |
 
 ### What matters here
