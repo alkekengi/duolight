@@ -22,7 +22,7 @@ and that app alone turns dark, or light.
 - **It is real dark mode.** The app uses its own dark design: nothing is inverted or tinted.
 - **It is live.** Nothing is reopened, and your work stays where it is.
 - **It stays out of the way.** A lamp in the menu bar, or not even that.
-- **It speaks your language.** English, Italian, French, German, Russian, Hebrew, Croatian and Neapolitan.
+- **It speaks your language.** English, Italian, French, German, Russian, Hebrew and Croatian.
 
 ## Install
 
