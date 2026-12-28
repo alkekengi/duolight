@@ -1,7 +1,9 @@
-// Publishes the website with Cloudflare, each time main changes. Its build command there is `node Tools/make-site.mjs`, which makes the pages in site.
+// Publishes the website with Cloudflare, each time main changes. There is no code to run: only the files in site.
 {
   "name": "duolight",
   "compatibility_date": "2026-12-24",
+  // The pages are not in git: this makes them before publishing.
+  "build": { "command": "node Tools/make-site.mjs" },
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
