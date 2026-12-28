@@ -1,4 +1,4 @@
-// Publishes the website with Cloudflare, each time main changes. There is no code to run: only the files in site.
+// Publishes the website with Cloudflare, each time main changes. Its build command there is `node Tools/make-site.mjs`, which makes the pages in site.
 {
   "name": "duolight",
   "compatibility_date": "2026-12-24",

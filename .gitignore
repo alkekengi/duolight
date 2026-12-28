@@ -2,3 +2,9 @@
 DuoLight.app/
 .DS_Store
 dist/
+# Made by ./make-site.sh. Cloudflare runs it when it publishes the website.
+site/index.html
+site/??/
+site/404.html
+site/sitemap.xml
+site/robots.txt
